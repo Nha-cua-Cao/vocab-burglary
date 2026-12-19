@@ -1,0 +1,70 @@
+.body {
+  display: grid;
+  gap: 12px;
+  min-width: 0;
+}
+.units {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.unitChip {
+  padding: 4px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--glass-border);
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.12), rgba(0, 0, 0, 0.35));
+  color: var(--text-2);
+  font: inherit;
+  font-size: 0.82rem;
+  cursor: pointer;
+}
+.unitChip:focus-visible,
+.search:focus-visible,
+.toggle:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 2px var(--aqua);
+}
+.unitChip[aria-pressed='true'] {
+  color: #04202b;
+  border-color: var(--aqua);
+  background: linear-gradient(180deg, #b6f3ff, var(--aqua));
+}
+.search {
+  height: 38px;
+  padding: 0 16px;
+  border-radius: 999px;
+  border: 1px solid var(--glass-border);
+  background: rgba(0, 0, 0, 0.45);
+  color: var(--text-1);
+  font: inherit;
+}
+.cardStage {
+  height: min(46vh, 380px);
+  min-height: 220px;
+  display: grid;
+  place-items: center;
+  perspective: 1400px;
+  touch-action: pan-y;
+  user-select: none;
+}
+.empty {
+  padding: 24px;
+  text-align: center;
+  color: var(--text-2);
+}
+.toggle {
+  justify-self: start;
+  padding: 6px 14px;
+  border-radius: 999px;
+  border: 1px solid var(--glass-border);
+  background: rgba(255, 255, 255, 0.06);
+  color: var(--text-1);
+  font: inherit;
+  cursor: pointer;
+}
+.grammarBox {
+  height: min(34vh, 300px);
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}

@@ -1,0 +1,237 @@
+.page {
+  height: 100%;
+  min-height: 0;
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr);
+  gap: 12px;
+  padding: 14px 20px 16px;
+}
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  padding: 10px 18px;
+}
+.headTitle {
+  margin: 0;
+  font-size: 1.1rem;
+}
+.body {
+  min-height: 0;
+}
+
+.panel {
+  height: 100%;
+  min-height: 0;
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) auto;
+}
+.panelScroll {
+  min-height: 0;
+  padding: 16px 20px;
+  display: grid;
+  align-content: start;
+  gap: 14px;
+}
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 10px 14px;
+  padding: 10px 18px;
+  border-top: 1px solid var(--glass-border);
+}
+.score {
+  margin-right: auto;
+  color: var(--aqua);
+  font-weight: 600;
+}
+.hintText {
+  margin: 0;
+  color: var(--text-3);
+  font-size: 0.85rem;
+}
+.legend {
+  margin: 0;
+  color: var(--text-3);
+  font-size: 0.85rem;
+}
+.instructions {
+  margin: 0;
+  color: var(--text-2);
+  font-size: 0.9rem;
+}
+
+/* Reading typography: ~65ch measure, generous leading. */
+.passage {
+  max-width: 65ch;
+  display: grid;
+  gap: 12px;
+}
+.passageTitle {
+  margin: 0;
+  font-size: 1.25rem;
+  color: var(--aqua);
+}
+.paragraph {
+  margin: 0;
+  line-height: 1.65;
+}
+.note {
+  margin: 0;
+  font-size: 0.8rem;
+  font-style: italic;
+  color: var(--text-3);
+}
+
+.question {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  display: grid;
+  gap: 8px;
+  min-width: 0;
+}
+.legend + .options {
+  margin-top: 0;
+}
+.question .legend {
+  padding: 0;
+  margin-bottom: 6px;
+  color: var(--text-1);
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.45;
+}
+.options {
+  display: grid;
+  gap: 8px;
+}
+.option {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 14px;
+  border-radius: var(--radius-s);
+  border: 1px solid var(--glass-border);
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0.02) 50%, rgba(0, 0, 0, 0.3));
+  box-shadow: var(--glass-highlight);
+  cursor: pointer;
+  transition: border-color 180ms var(--ease), box-shadow 180ms var(--ease), background 180ms var(--ease);
+}
+.option:hover {
+  border-color: rgba(95, 227, 255, 0.5);
+}
+.option:has(input:focus-visible) {
+  box-shadow: 0 0 0 2px var(--aqua);
+}
+.option input {
+  accent-color: var(--aqua);
+}
+.picked {
+  border-color: var(--aqua);
+  box-shadow: var(--glass-highlight), 0 0 14px rgba(95, 227, 255, 0.35);
+}
+.right {
+  border-color: var(--success);
+  box-shadow: var(--glass-highlight), 0 0 14px rgba(93, 255, 176, 0.35);
+}
+.wrong {
+  border-color: var(--danger);
+  box-shadow: var(--glass-highlight), 0 0 14px rgba(255, 107, 125, 0.35);
+}
+.explanation {
+  margin: 0;
+  color: var(--text-2);
+  font-size: 0.9rem;
+}
+
+/* Writing task */
+.badge {
+  justify-self: start;
+  padding: 3px 12px;
+  border-radius: 999px;
+  border: 1px solid rgba(95, 227, 255, 0.45);
+  background: rgba(95, 227, 255, 0.12);
+  color: var(--aqua);
+  font-size: 0.82rem;
+}
+.prompt {
+  line-height: 1.55;
+}
+.requirements {
+  margin: 0;
+  padding-left: 1.2em;
+  display: grid;
+  gap: 4px;
+  color: var(--text-2);
+  font-size: 0.9rem;
+}
+.requirements li::marker {
+  color: var(--lime);
+}
+.editor {
+  width: 100%;
+  box-sizing: border-box;
+  min-height: 220px;
+  resize: vertical;
+  padding: 12px 14px;
+  border-radius: var(--radius-s);
+  border: 1px solid var(--glass-border);
+  background: rgba(0, 0, 0, 0.5);
+  box-shadow: var(--glass-highlight), inset 0 2px 10px rgba(0, 0, 0, 0.5);
+  color: var(--text-1);
+  font: inherit;
+  line-height: 1.6;
+}
+.editor:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 2px var(--aqua);
+}
+.editor:disabled {
+  opacity: 0.6;
+}
+.counter {
+  margin: 0;
+  color: var(--text-2);
+  font-size: 0.85rem;
+  transition: color 180ms var(--ease);
+}
+.counterWarn {
+  color: var(--gold);
+}
+.error {
+  color: var(--danger);
+}
+
+.resultBox {
+  display: grid;
+  gap: 14px;
+}
+.compare {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px;
+}
+.compareCol {
+  min-width: 0;
+  padding: 10px 14px;
+  border-radius: var(--radius-s);
+  border: 1px solid var(--glass-border);
+  background: rgba(0, 0, 0, 0.35);
+}
+.compareTitle {
+  margin: 0 0 6px;
+  font-size: 0.9rem;
+  color: var(--aqua);
+}
+.compareText {
+  margin: 0;
+  white-space: pre-wrap;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}

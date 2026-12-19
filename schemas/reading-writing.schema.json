@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://vocab-burglary.github.io/schemas/reading-writing.schema.json",
+  "title": "ReadingWriting",
+  "description": "units/<unitId>/reading-writing.json — lesson 4 (model & guided practice).",
+  "type": "object",
+  "properties": {
+    "schemaVersion": { "$ref": "common.schema.json#/$defs/schemaVersion" },
+    "id": { "$ref": "common.schema.json#/$defs/id" },
+    "unitId": { "type": "string" },
+    "title": { "type": "string" },
+    "textType": { "type": "string" },
+    "passage": {
+      "type": "object",
+      "properties": {
+        "title": { "type": "string" },
+        "paragraphs": { "type": "array", "items": { "$ref": "common.schema.json#/$defs/markupText" }, "minItems": 1 },
+        "note": { "type": "string" },
+        "source": { "type": "string" }
+      },
+      "additionalProperties": false,
+      "required": ["title", "paragraphs"]
+    },
+    "annotations": { "type": "array", "items": { "$ref": "common.schema.json#/$defs/annotation" } },
+    "comprehension": {
+      "type": "object",
+      "properties": {
+        "instructions": { "type": "string" },
+        "questions": { "type": "array", "items": { "$ref": "common.schema.json#/$defs/mcq" }, "minItems": 1 }
+      },
+      "additionalProperties": false,
+      "required": ["instructions", "questions"]
+    },
+    "writing": {
+      "type": "object",
+      "properties": {
+        "format": { "enum": ["article", "essay", "email", "letter", "report", "review", "story", "proposal", "blog-post", "summary"] },
+        "prompt": { "$ref": "common.schema.json#/$defs/richText" },
+        "requirements": { "type": "array", "items": { "type": "string" } },
+        "wordCount": {
+          "type": "object",
+          "properties": { "min": { "type": "integer", "minimum": 1 }, "max": { "type": "integer", "minimum": 1 } },
+          "additionalProperties": false,
+          "required": ["min", "max"]
+        },
+        "modelAnswer": { "$ref": "common.schema.json#/$defs/plainText" },
+        "rubric": { "type": "array", "items": { "$ref": "common.schema.json#/$defs/rubricItem" }, "minItems": 1 }
+      },
+      "additionalProperties": false,
+      "required": ["format", "prompt", "modelAnswer", "rubric"]
+    }
+  },
+  "additionalProperties": false,
+  "required": ["schemaVersion", "id", "unitId", "title", "textType", "passage", "annotations", "comprehension", "writing"]
+}

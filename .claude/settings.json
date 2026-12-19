@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "deny": [
+        "Bash",
+        "PowerShell",
+        "Monitor",
+        "WebFetch",
+        "WebSearch"
+    ]
+  },
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash|PowerShell|Monitor",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 .claude/hooks/block-execution.py"
+          }
+        ]
+      }
+    ]
+  }
+}

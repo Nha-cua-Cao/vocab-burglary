@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "appName": "Vocab Burglary",
+  "defaultLocale": "vi",
+  "supportedLocales": [{ "code": "vi", "name": "Tiếng Việt" }],
+  "catalogPath": "catalog.json",
+  "learning": {
+    "maxAttemptsPerSession": 3,
+    "goodResultRatio": 0.6,
+    "objectiveGoodIfWrongLessThan": 2,
+    "exerciseItemsPerType": 5,
+    "listeningMaxPlays": 2,
+    "sessionOrderTimeBudgetMs": 1500
+  },
+  "mascot": { "maxCharsPerPage": 160, "minLastPageChars": 40 },
+  "gemini": {
+    "endpoint": "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
+    "models": ["gemini-3.5-flash-lite", "gemini-3.8-flash", "gemini-2.5-flash"],
+    "temperature": 0.2,
+    "timeoutMs": 45000,
+    "apiKeyGuideUrl": "https://ai.google.dev/gemini-api/docs/api-key",
+    "apiKeyCreateUrl": "https://aistudio.google.com/api-keys"
+  },
+  "speech": {
+    "recommendedBrowser": "Microsoft Edge (Windows 11)",
+    "maxRecordingSeconds": 120
+  }
+}

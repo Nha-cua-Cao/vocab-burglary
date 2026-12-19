@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://vocab-burglary.github.io/schemas/progress-export.schema.json",
+  "title": "Progress backup file",
+  "description": "File produced by 'Sao lưu tiến độ' and accepted by 'Khôi phục'. Never contains the Gemini API key.",
+  "type": "object",
+  "properties": {
+    "app": { "const": "vocab-burglary" },
+    "exportVersion": { "const": 1 },
+    "exportedAt": { "type": "string", "format": "date-time" },
+    "dbVersion": { "type": "integer" },
+    "stores": {
+      "type": "object",
+      "properties": {
+        "settings": { "type": "array", "items": { "type": "object" } },
+        "tutorials": { "type": "array", "items": { "type": "object" } },
+        "enrollments": { "type": "array", "items": { "type": "object" } },
+        "sessionRecords": { "type": "array", "items": { "type": "object" } },
+        "attempts": { "type": "array", "items": { "type": "object" } },
+        "exerciseHistory": { "type": "array", "items": { "type": "object" } }
+      },
+      "additionalProperties": false,
+      "required": ["settings", "tutorials", "enrollments", "sessionRecords", "attempts", "exerciseHistory"]
+    }
+  },
+  "additionalProperties": false,
+  "required": ["app", "exportVersion", "exportedAt", "dbVersion", "stores"]
+}

@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "locale": "vi",
+  "characters": {
+    "fox": { "name": "Kit", "role": "guide", "assetPrefix": "mascot-fox" },
+    "dog": { "name": "Mochi", "role": "cheerleader", "assetPrefix": "mascot-dog" }
+  },
+  "tutorials": {
+    "home": {
+      "title": "Chào mừng bạn",
+      "steps": [
+        { "id": "home-1", "character": "fox", "pose": "waving", "text": "Chào bạn! Mình là Kit, còn đây là Mochi. Tụi mình sẽ đồng hành cùng bạn trên hành trình chinh phục ngoại ngữ." },
+        { "id": "home-2", "character": "dog", "pose": "happy", "text": "Bạn không cần đăng ký hay đăng nhập gì cả. Mọi tiến độ học được lưu ngay trên trình duyệt của bạn!" },
+        { "id": "home-3", "character": "fox", "pose": "pointing", "target": "home-search", "placement": "bottom", "text": "Gõ vào đây để tìm khóa học theo tên hoặc chủ đề." },
+        { "id": "home-4", "character": "fox", "pose": "pointing", "target": "home-filters", "placement": "bottom", "text": "Dùng bộ lọc để chọn ngôn ngữ muốn học, ngôn ngữ của bạn, trình độ và chủ đề." },
+        { "id": "home-5", "character": "dog", "pose": "pointing", "target": "home-course-card", "placement": "right", "text": "Thấy khóa học ưng ý thì nhấn vào thẻ để xem chi tiết và bắt đầu học nhé!" }
+      ]
+    },
+    "course": {
+      "title": "Lộ trình học",
+      "steps": [
+        { "id": "course-1", "character": "fox", "pose": "explaining", "target": "course-progress-map", "placement": "right",
+          "text": "Mỗi unit có 4 bài: từ vựng & ngữ pháp, luyện tập, nghe – nói, đọc – viết. Các bài của nhiều unit được xếp xen kẽ để bạn ôn lại kiến thức đúng lúc sắp quên. Lộ trình này được tạo riêng cho bạn ngay khi bạn bắt đầu khóa học.",
+          "pages": [
+            "Mỗi unit có 4 bài: từ vựng & ngữ pháp, luyện tập, nghe – nói, đọc – viết.",
+            "Các bài của nhiều unit được xếp xen kẽ để bạn ôn lại kiến thức đúng lúc sắp quên.",
+            "Lộ trình này được tạo riêng cho bạn ngay khi bạn bắt đầu khóa học."
+          ] },
+        { "id": "course-2", "character": "fox", "pose": "pointing", "target": "course-current-session", "placement": "bottom", "text": "Bạn chỉ có thể học bài hiện tại — không nhảy tới hay quay lui được. Cứ đi từng bước, đều đặn là tiến bộ!" },
+        { "id": "course-3", "character": "dog", "pose": "pointing", "target": "course-menu", "placement": "left", "text": "Ở menu này bạn có thể sao lưu, khôi phục hoặc đặt lại tiến độ học." }
+      ]
+    },
+    "lesson1": {
+      "title": "Thẻ từ vựng",
+      "steps": [
+        { "id": "l1-1", "character": "fox", "pose": "pointing", "target": "l1-flashcard", "placement": "right", "text": "Nhấn vào thẻ để lật xem nghĩa và câu ví dụ." },
+        { "id": "l1-2", "character": "fox", "pose": "explaining", "target": "l1-nav", "placement": "top", "text": "Vuốt trái/phải (hoặc dùng phím mũi tên ← →) để chuyển sang từ trước/sau." },
+        { "id": "l1-3", "character": "fox", "pose": "pointing", "target": "l1-grammar", "placement": "left", "text": "Bên phải là phần giải thích ngữ pháp được dùng trong câu ví dụ của thẻ đang xem." },
+        { "id": "l1-4", "character": "dog", "pose": "happy", "target": "l1-progress", "placement": "bottom", "text": "Lật hết tất cả các thẻ là bạn có thể chọn xem lại hoặc chuyển sang luyện tập. Cố lên nào!" }
+      ]
+    },
+    "lesson2": {
+      "title": "Luyện tập",
+      "steps": [
+        { "id": "l2-1", "character": "fox", "pose": "explaining", "target": "l2-exercise-list", "placement": "right", "text": "Có 4 dạng bài: dịch sang tiếng Việt, điền từ vựng, điền ngữ pháp và dịch sang ngoại ngữ. Mỗi dạng 5 câu." },
+        { "id": "l2-2", "character": "dog", "pose": "pointing", "target": "review-button", "placement": "bottom", "text": "Quên từ? Nhấn nút này để mở lại thẻ từ vựng. Câu trả lời của bạn vẫn được giữ nguyên." },
+        { "id": "l2-3", "character": "fox", "pose": "pointing", "target": "l2-submit", "placement": "top", "text": "Làm xong thì nộp bài. Bạn có thể chấm bằng AI (Gemini) hoặc tự đối chiếu với đáp án mẫu." }
+      ]
+    },
+    "lesson3Phase1": {
+      "title": "Nghe",
+      "steps": [
+        { "id": "l3a-1", "character": "fox", "pose": "pointing", "target": "l3-play", "placement": "bottom", "text": "Nhấn nút phát để bắt đầu nghe. Mỗi phần bạn chỉ được nghe 2 lần, không thể tạm dừng hay tua." },
+        { "id": "l3a-2", "character": "fox", "pose": "thinking", "target": "l3-play", "placement": "bottom",
+          "text": "Lưu ý: bài nghe dùng giọng đọc có sẵn của trình duyệt. Một số trình duyệt không có giọng đọc, hoặc chỉ có một giọng cho mỗi ngôn ngữ, nên bài hội thoại có thể hơi khó phân biệt người nói. Để có nhiều giọng nhất, bạn nên dùng Microsoft Edge trên Windows 11." },
+        { "id": "l3a-3", "character": "dog", "pose": "pointing", "target": "l3-dictation", "placement": "right", "text": "Trước tiên, nghe và điền 5 từ còn thiếu vào đoạn văn. Sau đó sẽ đến phần câu hỏi nghe hiểu." }
+      ]
+    },
+    "lesson3Phase2": {
+      "title": "Nói",
+      "steps": [
+        { "id": "l3b-1", "character": "fox", "pose": "pointing", "target": "l3-annotations", "placement": "right", "text": "Những chỗ được gạch chân là điểm ngữ pháp hoặc kỹ năng mà giảng viên muốn bạn chú ý. Nhấn vào để mình giải thích nhé." },
+        { "id": "l3b-2", "character": "fox", "pose": "explaining", "target": "l3-mic", "placement": "left", "text": "Nhấn vào micro để nói. Bạn không thể sửa câu trả lời bằng bàn phím — muốn sửa thì nhấn micro và nói lại, nội dung cũ sẽ bị ghi đè." },
+        { "id": "l3b-3", "character": "fox", "pose": "thinking", "target": "l3-auto-continue", "placement": "top", "text": "Với bài hội thoại: nhấn 'Tiếp tục' để nghe câu tiếp theo, hoặc bật tự động tiếp tục. Nếu bạn ghi âm lại một câu phía trước, các lượt sau câu đó sẽ bị xóa để hội thoại liền mạch." },
+        { "id": "l3b-4", "character": "dog", "pose": "happy", "target": "l3-skip", "placement": "top", "text": "Không có micro? Không sao, bạn có thể bỏ qua phần nói và vẫn được tính là hoàn thành bài." }
+      ]
+    },
+    "lesson4Phase1": {
+      "title": "Đọc",
+      "steps": [
+        { "id": "l4a-1", "character": "fox", "pose": "pointing", "target": "l4-passage", "placement": "right", "text": "Đọc bài bên trái, sau đó trả lời các câu hỏi bên phải rồi nhấn nộp bài." }
+      ]
+    },
+    "lesson4Phase2": {
+      "title": "Viết",
+      "steps": [
+        { "id": "l4b-1", "character": "fox", "pose": "pointing", "target": "l4-annotations", "placement": "right", "text": "Bài đọc giờ có gạch chân các điểm mẫu: câu chủ đề, ví dụ, từ nối, ngữ pháp… Nhấn vào để xem giải thích." },
+        { "id": "l4b-2", "character": "dog", "pose": "pointing", "target": "l4-editor", "placement": "left", "text": "Viết bài của bạn vào đây theo yêu cầu đề bài. Hãy thử áp dụng những điểm vừa học!" }
+      ]
+    },
+    "reviewMode": {
+      "title": "Chế độ ôn tập",
+      "steps": [
+        { "id": "rv-1", "character": "dog", "pose": "celebrating", "target": "course-progress-map", "placement": "right", "text": "Bạn đã hoàn thành khóa học! Giờ bạn có thể chọn bất kỳ bài nào trong 60 bài để ôn lại." },
+        { "id": "rv-2", "character": "fox", "pose": "pointing", "target": "course-random-review", "placement": "bottom", "text": "Không biết ôn bài nào? Nhấn 'Ôn ngẫu nhiên' để mình chọn giúp bạn." }
+      ]
+    }
+  },
+  "messages": {
+    "session.firstLesson1Completed": {
+      "variants": [
+        { "character": "fox", "pose": "explaining",
+          "text": "Tuyệt vời! Nhưng đừng nghĩ học một lần là xong nhé. Những từ vựng và ngữ pháp này sẽ quay lại trong các bài luyện tập, nghe – nói và đọc – viết ở những buổi sau, đúng lúc bạn bắt đầu quên. Lặp lại ngắt quãng là cách giúp kiến thức ở lại lâu nhất." }
+      ]
+    },
+    "lesson1.allCardsViewed": {
+      "variants": [ { "character": "dog", "pose": "happy", "text": "Bạn đã xem hết các thẻ rồi! Muốn xem lại hay chuyển sang luyện tập?" } ]
+    },
+    "result.good": {
+      "variants": [
+        { "character": "dog", "pose": "celebrating", "text": "Xuất sắc! Bạn đạt {score}/{total}. Cứ giữ phong độ này nhé!" },
+        { "character": "dog", "pose": "happy", "text": "Giỏi quá! {score}/{total} — Mochi tự hào về bạn lắm!" },
+        { "character": "fox", "pose": "happy", "text": "Rất tốt! {score}/{total}. Bạn đang tiến bộ rõ rệt đấy." }
+      ]
+    },
+    "result.encourage": {
+      "variants": [
+        { "character": "dog", "pose": "encouraging", "text": "Bạn đạt {score}/{total}. Không sao cả, sai là một phần của việc học! Xem lại đáp án và giải thích nhé." },
+        { "character": "fox", "pose": "encouraging", "text": "{score}/{total} — chưa như ý, nhưng mỗi lỗi sai là một bài học. Đọc kỹ giải thích rồi thử lại nếu bạn muốn." },
+        { "character": "dog", "pose": "encouraging", "text": "Cố lên nào! {score}/{total} chỉ là điểm khởi đầu. Lần sau chắc chắn sẽ tốt hơn!" }
+      ]
+    },
+    "result.compareOnly": {
+      "variants": [
+        { "character": "fox", "pose": "thinking", "text": "Đây là đáp án mẫu. Hãy so sánh với câu trả lời của bạn — chú ý cách dùng từ vựng và ngữ pháp của bài." }
+      ]
+    },
+    "attempts.retryAvailable": {
+      "variants": [ { "character": "fox", "pose": "talking", "text": "Bạn còn {attemptsLeft} lần làm lại. Muốn thử lại hay học tiếp?" } ]
+    },
+    "attempts.noneLeft": {
+      "variants": [ { "character": "fox", "pose": "explaining", "text": "Bạn đã dùng hết lượt làm lại cho bài này. Mình học tiếp nhé — kiến thức này sẽ còn được ôn lại sau!" } ]
+    },
+    "speaking.skipped": {
+      "variants": [ { "character": "dog", "pose": "happy", "text": "Đã bỏ qua phần nói. Bài học vẫn được tính là hoàn thành. Khi có micro, bạn có thể ôn lại sau khi xong khóa học nhé!" } ]
+    },
+    "speaking.unsupported": {
+      "variants": [ { "character": "fox", "pose": "thinking", "text": "Trình duyệt này chưa hỗ trợ nhận diện giọng nói. Hãy thử Microsoft Edge hoặc Google Chrome, hoặc bỏ qua phần nói." } ]
+    },
+    "tts.unsupported": {
+      "variants": [ { "character": "fox", "pose": "thinking", "text": "Trình duyệt này không có giọng đọc cho ngôn ngữ của khóa học. Bạn nên dùng Microsoft Edge trên Windows 11. Tạm thời bạn có thể đọc nội dung bài nghe thay vì nghe." } ]
+    },
+    "ai.error": {
+      "variants": [ { "character": "fox", "pose": "surprised", "text": "Ôi, có lỗi khi gọi AI: {error}. Bạn kiểm tra lại API key rồi thử lại nhé, hoặc chọn đối chiếu với đáp án mẫu." } ]
+    },
+    "unit.notReady": {
+      "variants": [ { "character": "fox", "pose": "thinking", "text": "Nội dung của unit này đang được biên soạn. Bạn có thể bỏ qua bài này để học tiếp." } ]
+    },
+    "course.completed": {
+      "variants": [ { "character": "dog", "pose": "celebrating", "text": "Chúc mừng bạn đã hoàn thành khóa học \"{courseTitle}\"! Giờ bạn có thể ôn lại bất kỳ bài nào." } ]
+    }
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://vocab-burglary.github.io/schemas/listening-speaking.schema.json",
+  "title": "ListeningSpeaking",
+  "description": "units/<unitId>/listening-speaking.json — lesson 3 (model & guided practice).",
+  "type": "object",
+  "properties": {
+    "schemaVersion": { "$ref": "common.schema.json#/$defs/schemaVersion" },
+    "id": { "$ref": "common.schema.json#/$defs/id" },
+    "unitId": { "type": "string" },
+    "title": { "type": "string" },
+    "mode": { "enum": ["monologue", "dialogue"] },
+    "speakers": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": { "type": "string", "pattern": "^[A-Z]$" },
+          "name": { "type": "string" },
+          "voiceHint": { "$ref": "common.schema.json#/$defs/voiceHint" }
+        },
+        "additionalProperties": false,
+        "required": ["id", "name"]
+      },
+      "minItems": 1,
+      "maxItems": 2
+    },
+    "script": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": { "$ref": "common.schema.json#/$defs/id" },
+          "speaker": { "type": "string", "pattern": "^[A-Z]$" },
+          "text": { "$ref": "common.schema.json#/$defs/markupText" }
+        },
+        "additionalProperties": false,
+        "required": ["id", "speaker", "text"]
+      },
+      "minItems": 1
+    },
+    "annotations": { "type": "array", "items": { "$ref": "common.schema.json#/$defs/annotation" } },
+    "dictation": {
+      "type": "object",
+      "properties": { "instructions": { "type": "string" }, "maxPlays": { "type": "integer", "minimum": 1 } },
+      "additionalProperties": false,
+      "required": ["instructions", "maxPlays"]
+    },
+    "comprehension": {
+      "type": "object",
+      "properties": {
+        "instructions": { "type": "string" },
+        "maxPlays": { "type": "integer", "minimum": 1 },
+        "questions": { "type": "array", "items": { "$ref": "common.schema.json#/$defs/mcq" }, "minItems": 1 }
+      },
+      "additionalProperties": false,
+      "required": ["instructions", "maxPlays", "questions"]
+    },
+    "speaking": {
+      "type": "object",
+      "properties": {
+        "format": { "enum": ["workplace-conversation", "informal-conversation", "short-presentation", "explanation", "storytelling"] },
+        "prompt": { "$ref": "common.schema.json#/$defs/richText" },
+        "tips": { "type": "array", "items": { "type": "string" } },
+        "userRole": { "type": "string" },
+        "partnerSpeakerId": { "type": "string", "pattern": "^[A-Z]$" },
+        "partnerTurns": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": { "$ref": "common.schema.json#/$defs/id" },
+              "text": { "$ref": "common.schema.json#/$defs/plainText" },
+              "modelResponse": { "$ref": "common.schema.json#/$defs/plainText" }
+            },
+            "additionalProperties": false,
+            "required": ["id", "text", "modelResponse"]
+          },
+          "minItems": 1
+        },
+        "modelAnswer": { "$ref": "common.schema.json#/$defs/plainText" },
+        "rubric": { "type": "array", "items": { "$ref": "common.schema.json#/$defs/rubricItem" }, "minItems": 1 }
+      },
+      "additionalProperties": false,
+      "description": "mode=monologue → modelAnswer required. mode=dialogue → userRole, partnerSpeakerId, partnerTurns required.",
+      "required": ["format", "prompt", "rubric"]
+    }
+  },
+  "additionalProperties": false,
+  "required": ["schemaVersion", "id", "unitId", "title", "mode", "speakers", "script", "annotations", "dictation", "comprehension", "speaking"]
+}

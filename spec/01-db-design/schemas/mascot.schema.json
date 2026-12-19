@@ -1,0 +1,190 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://vocab-burglary.github.io/schemas/mascot.schema.json",
+  "title": "Mascot scripts",
+  "description": "public/data/mascot/<locale>.json — tutorials and reaction messages. Placeholders: {score} {total} {attemptsLeft} {courseTitle} {error}.",
+  "type": "object",
+  "properties": {
+    "schemaVersion": {
+      "$ref": "common.schema.json#/$defs/schemaVersion"
+    },
+    "locale": {
+      "type": "string"
+    },
+    "characters": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "role": {
+            "type": "string"
+          },
+          "assetPrefix": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false,
+        "required": [
+          "name",
+          "role",
+          "assetPrefix"
+        ]
+      }
+    },
+    "tutorials": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "title": {
+            "type": "string"
+          },
+          "steps": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "character": {
+                  "type": "string"
+                },
+                "pose": {
+                  "enum": [
+                    "idle",
+                    "talking",
+                    "waving",
+                    "pointing",
+                    "explaining",
+                    "thinking",
+                    "happy",
+                    "celebrating",
+                    "encouraging",
+                    "surprised"
+                  ]
+                },
+                "text": {
+                  "type": "string"
+                },
+                "pages": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  },
+                  "minItems": 1
+                },
+                "target": {
+                  "type": "string",
+                  "description": "value of a data-tour attribute in the UI"
+                },
+                "placement": {
+                  "enum": [
+                    "top",
+                    "bottom",
+                    "left",
+                    "right",
+                    "center"
+                  ]
+                }
+              },
+              "additionalProperties": false,
+              "required": [
+                "character",
+                "pose",
+                "text"
+              ]
+            },
+            "minItems": 1
+          }
+        },
+        "additionalProperties": false,
+        "required": [
+          "title",
+          "steps"
+        ]
+      }
+    },
+    "messages": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "variants": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "character": {
+                  "type": "string"
+                },
+                "pose": {
+                  "enum": [
+                    "idle",
+                    "talking",
+                    "waving",
+                    "pointing",
+                    "explaining",
+                    "thinking",
+                    "happy",
+                    "celebrating",
+                    "encouraging",
+                    "surprised"
+                  ]
+                },
+                "text": {
+                  "type": "string"
+                },
+                "pages": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  },
+                  "minItems": 1
+                },
+                "target": {
+                  "type": "string",
+                  "description": "value of a data-tour attribute in the UI"
+                },
+                "placement": {
+                  "enum": [
+                    "top",
+                    "bottom",
+                    "left",
+                    "right",
+                    "center"
+                  ]
+                }
+              },
+              "additionalProperties": false,
+              "required": [
+                "character",
+                "pose",
+                "text"
+              ]
+            },
+            "minItems": 1
+          }
+        },
+        "additionalProperties": false,
+        "required": [
+          "variants"
+        ]
+      }
+    }
+  },
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "locale",
+    "characters",
+    "tutorials",
+    "messages"
+  ]
+}

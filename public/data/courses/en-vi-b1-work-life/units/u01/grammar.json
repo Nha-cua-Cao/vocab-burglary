@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "unitId": "u01",
+  "items": [
+    {
+      "id": "u01-g01",
+      "title": "Present simple vs. present continuous",
+      "titleTranslation": "Hiện tại đơn và hiện tại tiếp diễn",
+      "pattern": "S + V(s/es) (thói quen)  |  S + am/is/are + V-ing (tạm thời / đang thay đổi)",
+      "summary": "Hiện tại đơn dùng cho thói quen, sự thật lâu dài. Hiện tại tiếp diễn dùng cho việc đang diễn ra, tạm thời hoặc đang thay đổi.",
+      "explanation": "**Hiện tại đơn** mô tả thói quen và lịch trình lặp lại, thường đi với trạng từ tần suất (always, usually, often, never…). Trạng từ tần suất đứng **trước động từ thường** nhưng **sau động từ to be**.\n\n**Hiện tại tiếp diễn** mô tả việc đang xảy ra quanh thời điểm hiện tại, mang tính **tạm thời** (this week, at the moment, these days) hoặc **đang thay đổi** (getting, becoming).\n\nMẹo: nếu tình huống sẽ sớm kết thúc hoặc đang dần thay đổi → dùng tiếp diễn.",
+      "examples": [
+        {
+          "text": "I usually take the bus to work.",
+          "translation": "Tôi thường đi xe buýt đi làm."
+        },
+        {
+          "text": "This week I am taking the train because my car is at the garage.",
+          "translation": "Tuần này tôi đi tàu vì xe tôi đang ở xưởng sửa."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "I am usually take the bus.",
+          "right": "I usually take the bus.",
+          "note": "Không dùng 'am' với động từ thường ở thì hiện tại đơn."
+        },
+        {
+          "wrong": "She is always punctual and she is liking her job.",
+          "right": "She is always punctual and she likes her job.",
+          "note": "Động từ chỉ trạng thái (like, know, want) thường không dùng tiếp diễn."
+        }
+      ]
+    },
+    {
+      "id": "u01-g02",
+      "title": "Used to + infinitive (past habits)",
+      "titleTranslation": "Used to + động từ nguyên mẫu (thói quen trong quá khứ)",
+      "pattern": "S + used to + V  |  S + didn't use to + V  |  Did + S + use to + V?",
+      "summary": "'Used to' diễn tả thói quen hoặc trạng thái trong quá khứ nay không còn nữa.",
+      "explanation": "Dùng **used to + V nguyên mẫu** khi muốn nhấn mạnh sự **khác biệt giữa quá khứ và hiện tại**.\n\n- Khẳng định: *I used to live in Hue.*\n- Phủ định: *I **didn't use to** like coffee.* (không có 'd' sau did)\n- Nghi vấn: *Did you **use to** walk to school?*\n\nĐừng nhầm với **be/get used to + V-ing** (quen với việc gì).",
+      "examples": [
+        {
+          "text": "I used to work in a bank, but now I teach English.",
+          "translation": "Tôi từng làm ở ngân hàng, nhưng giờ tôi dạy tiếng Anh."
+        },
+        {
+          "text": "We didn't use to have flexible hours.",
+          "translation": "Trước đây chúng tôi không có giờ làm linh hoạt."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "I use to walk to school when I was a child.",
+          "right": "I used to walk to school when I was a child.",
+          "note": "Ở câu khẳng định phải là 'used to'."
+        },
+        {
+          "wrong": "She didn't used to drink coffee.",
+          "right": "She didn't use to drink coffee.",
+          "note": "Sau 'did/didn't' dùng 'use to'."
+        }
+      ]
+    },
+    {
+      "id": "u01-g03",
+      "title": "Comparatives with modifiers",
+      "titleTranslation": "So sánh hơn có từ chỉ mức độ",
+      "pattern": "much / far / a lot / a bit / slightly + adj-er / more + adj (+ than)",
+      "summary": "Thêm much, far, a lot (nhiều) hoặc a bit, slightly (một chút) trước dạng so sánh hơn để nói mức độ khác biệt.",
+      "explanation": "So sánh hơn: tính từ ngắn thêm **-er** (cheap → cheaper), tính từ dài dùng **more** (flexible → more flexible). Bất quy tắc: good → better, bad → worse.\n\nĐể nói **khác biệt lớn**: *much / far / a lot*. Để nói **khác biệt nhỏ**: *a bit / slightly / a little*.\n\nCó thể dùng **less + adj** cho nghĩa ngược lại: *far less stressful*.",
+      "examples": [
+        {
+          "text": "The train is much faster than the bus.",
+          "translation": "Tàu nhanh hơn xe buýt nhiều."
+        },
+        {
+          "text": "My new office is a bit smaller than my old one.",
+          "translation": "Văn phòng mới của tôi nhỏ hơn văn phòng cũ một chút."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "It is very cheaper than before.",
+          "right": "It is much cheaper than before.",
+          "note": "Không dùng 'very' trước so sánh hơn."
+        },
+        {
+          "wrong": "This route is more faster.",
+          "right": "This route is much faster.",
+          "note": "Không dùng 'more' với tính từ đã thêm -er."
+        }
+      ]
+    }
+  ]
+}

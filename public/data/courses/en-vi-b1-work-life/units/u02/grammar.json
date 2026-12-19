@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "unitId": "u02",
+  "items": [
+    {
+      "id": "u02-g01",
+      "title": "Polite requests: Could you…? / Would you mind + V-ing?",
+      "titleTranslation": "Yêu cầu lịch sự",
+      "pattern": "Could you + V…?  |  Would you mind + V-ing…?",
+      "summary": "Dùng 'Could you…?' và 'Would you mind + V-ing?' để nhờ ai đó làm việc gì một cách lịch sự trong môi trường công sở.",
+      "explanation": "**Could you + V nguyên mẫu?** là cách nhờ vả lịch sự, phổ biến nhất.\n\n**Would you mind + V-ing?** còn lịch sự hơn, dùng khi việc nhờ có thể gây phiền.\n\nLưu ý cách trả lời 'Would you mind…?': đồng ý thì nói *No, not at all / Of course not* (nghĩa là 'không phiền gì').\n\nCó thể thêm *please* hoặc mở đầu bằng *Sorry to bother you, but…* để mềm mỏng hơn.",
+      "examples": [
+        {
+          "text": "Could you send me the file, please?",
+          "translation": "Bạn có thể gửi tôi tệp đó được không?"
+        },
+        {
+          "text": "Would you mind closing the door?",
+          "translation": "Bạn có phiền đóng cửa giúp không?"
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "Would you mind to send the report?",
+          "right": "Would you mind sending the report?",
+          "note": "Sau 'mind' dùng V-ing."
+        },
+        {
+          "wrong": "Could you to check this?",
+          "right": "Could you check this?",
+          "note": "Sau 'could' dùng động từ nguyên mẫu không 'to'."
+        }
+      ]
+    },
+    {
+      "id": "u02-g02",
+      "title": "Present perfect with just / already / yet",
+      "titleTranslation": "Hiện tại hoàn thành với just / already / yet",
+      "pattern": "S + have/has + just/already + V3  |  S + haven't/hasn't + V3 … yet  |  Have/Has + S + V3 … yet?",
+      "summary": "Dùng hiện tại hoàn thành để cập nhật tiến độ: vừa mới xong (just), đã xong sớm hơn dự kiến (already), chưa xong (yet).",
+      "explanation": "**just**: vừa mới xảy ra — đứng giữa have/has và V3.\n\n**already**: đã xảy ra (thường sớm hơn mong đợi) — đứng giữa have/has và V3.\n\n**yet**: dùng trong câu phủ định và câu hỏi — đứng **cuối câu**.\n\nKhông dùng hiện tại hoàn thành với mốc thời gian cụ thể trong quá khứ (yesterday, last week).",
+      "examples": [
+        {
+          "text": "I have just finished the slides.",
+          "translation": "Tôi vừa làm xong slide."
+        },
+        {
+          "text": "Have you replied to the client yet?",
+          "translation": "Bạn đã trả lời khách hàng chưa?"
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "I have finished the report yesterday.",
+          "right": "I finished the report yesterday.",
+          "note": "Có mốc thời gian quá khứ cụ thể thì dùng quá khứ đơn."
+        },
+        {
+          "wrong": "I haven't yet sent it.",
+          "right": "I haven't sent it yet.",
+          "note": "'yet' thường đứng cuối câu."
+        }
+      ]
+    },
+    {
+      "id": "u02-g03",
+      "title": "First conditional",
+      "titleTranslation": "Câu điều kiện loại 1",
+      "pattern": "If + S + V(hiện tại đơn), S + will + V",
+      "summary": "Dùng câu điều kiện loại 1 để nói về một tình huống có thể xảy ra trong tương lai và kết quả của nó.",
+      "explanation": "Mệnh đề **if** dùng **hiện tại đơn** (không dùng will). Mệnh đề chính dùng **will + V**.\n\nHai mệnh đề có thể đổi chỗ; khi mệnh đề if đứng trước thì có dấu phẩy.\n\nTrong công việc, câu điều kiện loại 1 rất hữu ích để nêu rủi ro và đề xuất: *If we postpone the meeting, we will have less time.*",
+      "examples": [
+        {
+          "text": "If the client agrees, we will start next week.",
+          "translation": "Nếu khách hàng đồng ý, chúng ta sẽ bắt đầu vào tuần sau."
+        },
+        {
+          "text": "We will miss the deadline if we don't hire more people.",
+          "translation": "Chúng ta sẽ trễ hạn nếu không tuyển thêm người."
+        }
+      ],
+      "commonMistakes": [
+        {
+          "wrong": "If it will rain, we will cancel the trip.",
+          "right": "If it rains, we will cancel the trip.",
+          "note": "Không dùng 'will' trong mệnh đề if."
+        },
+        {
+          "wrong": "If you will call me, I answer.",
+          "right": "If you call me, I will answer.",
+          "note": "'will' nằm ở mệnh đề chính."
+        }
+      ]
+    }
+  ]
+}

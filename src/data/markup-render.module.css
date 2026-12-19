@@ -1,0 +1,69 @@
+.vocab {
+  color: var(--aqua);
+  text-shadow: 0 0 10px rgba(95, 227, 255, 0.55);
+  font-weight: 600;
+}
+.grammar {
+  color: var(--lime);
+  font-weight: 600;
+}
+.annotation {
+  appearance: none;
+  background: none;
+  border: 0;
+  margin: 0;
+  padding: 0;
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+  text-decoration: underline dotted var(--gold);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 4px;
+  transition: text-shadow 180ms var(--ease);
+}
+.annotation:hover,
+.annotation:focus-visible {
+  text-shadow: 0 0 10px rgba(255, 211, 107, 0.75);
+}
+.blankWrap {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 6px;
+  vertical-align: baseline;
+}
+.blank {
+  min-width: 6ch;
+  padding: 2px 8px;
+  border-radius: var(--radius-s);
+  border: 1px solid var(--glass-border);
+  background: rgba(0, 0, 0, 0.5);
+  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.6);
+  color: var(--text-1);
+  text-align: center;
+}
+.blank:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 2px var(--aqua);
+}
+.correct {
+  border-color: rgba(93, 255, 176, 0.7);
+  color: var(--success);
+}
+.incorrect {
+  border-color: rgba(255, 107, 125, 0.7);
+  color: var(--danger);
+}
+.answer {
+  color: var(--success);
+  font-weight: 600;
+}
+.list {
+  margin: 0 0 0.6em;
+  padding-left: 1.3em;
+}
+.para {
+  margin: 0 0 0.6em;
+}
+.md > :last-child {
+  margin-bottom: 0;
+}

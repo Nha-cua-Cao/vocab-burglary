@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-18T10:37:28.208Z",
+  "courses": [
+    {
+      "id": "en-vi-b1-work-life",
+      "version": "0.1.0",
+      "status": "preview",
+      "title": "English B1+ · Work & Daily Life",
+      "subtitle": "Tiếng Anh B1 → B2 cho người đi làm",
+      "description": "Khóa học tự học dành cho người Việt đã có nền tảng B1, tập trung vào tình huống đời sống và công sở. Mỗi unit gồm 4 bài: từ vựng & ngữ pháp, luyện tập, nghe – nói, đọc – viết; các bài được sắp xếp xen kẽ để ôn tập ngắt quãng.",
+      "targetLanguage": {
+        "code": "en",
+        "name": "English",
+        "englishName": "English",
+        "speechLocale": "en-US"
+      },
+      "learnerLanguage": {
+        "code": "vi",
+        "name": "Tiếng Việt",
+        "englishName": "Vietnamese",
+        "speechLocale": "vi-VN"
+      },
+      "level": {
+        "from": "B1",
+        "to": "B2",
+        "framework": "CEFR"
+      },
+      "tags": [
+        "work",
+        "daily-life",
+        "communication"
+      ],
+      "unitCount": 15,
+      "readyUnitCount": 2,
+      "coverImage": "courses/en-vi-b1-work-life/cover.webp",
+      "path": "courses/en-vi-b1-work-life/course.json",
+      "updatedAt": "2026-12-18"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://vocab-burglary.github.io/schemas/unit.schema.json",
+  "title": "Unit",
+  "description": "public/data/courses/<courseId>/units/<unitId>/unit.json",
+  "type": "object",
+  "properties": {
+    "schemaVersion": { "$ref": "common.schema.json#/$defs/schemaVersion" },
+    "id": { "type": "string", "pattern": "^u\\d{2,}$" },
+    "courseId": { "$ref": "common.schema.json#/$defs/id" },
+    "number": { "type": "integer", "minimum": 1 },
+    "title": { "type": "string" },
+    "titleTranslation": { "type": ["string", "null"] },
+    "description": { "type": "string" },
+    "learningGoals": { "type": "array", "items": { "type": "string" } },
+    "status": { "enum": ["ready", "draft"] },
+    "files": {
+      "type": "object",
+      "properties": {
+        "vocabulary": { "type": "string" },
+        "grammar": { "type": "string" },
+        "exercises": { "type": "string" },
+        "listeningSpeaking": { "type": "string" },
+        "readingWriting": { "type": "string" }
+      },
+      "additionalProperties": false,
+      "required": ["vocabulary", "grammar", "exercises", "listeningSpeaking", "readingWriting"]
+    }
+  },
+  "additionalProperties": false,
+  "required": ["schemaVersion", "id", "courseId", "number", "title", "titleTranslation", "description", "learningGoals", "status", "files"]
+}

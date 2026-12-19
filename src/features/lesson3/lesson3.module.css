@@ -1,0 +1,158 @@
+.page {
+  height: 100%;
+  min-height: 0;
+  display: grid;
+  grid-template-rows: auto auto minmax(0, 1fr);
+  gap: 12px;
+  padding: 14px 20px 16px;
+}
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  padding: 10px 18px;
+}
+.headTitle {
+  margin: 0;
+  font-size: 1.1rem;
+}
+.body {
+  min-height: 0;
+}
+
+.host {
+  flex: 1 1 auto;
+  height: 100%;
+  min-height: 0;
+}
+.panel {
+  height: 100%;
+  min-height: 0;
+  display: grid;
+  grid-template-rows: minmax(0, 1fr);
+}
+.panelScroll {
+  min-height: 0;
+  padding: 16px 20px;
+}
+
+.section {
+  display: grid;
+  gap: 14px;
+  align-content: start;
+}
+.sectionTitle {
+  margin: 0;
+  font-size: 1.05rem;
+  color: var(--aqua);
+}
+.instructions {
+  margin: 0;
+  color: var(--text-2);
+  font-size: 0.9rem;
+}
+
+/* Anti-copy: nothing in the script can be selected; only the inputs accept (typed) text. */
+.script {
+  display: grid;
+  gap: 10px;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+}
+.script input {
+  user-select: text;
+  -webkit-user-select: text;
+}
+.line {
+  margin: 0;
+  line-height: 2.2;
+}
+.speaker {
+  color: var(--gold);
+}
+.transcript {
+  display: grid;
+  gap: 8px;
+}
+.hintText {
+  margin: 0;
+  color: var(--text-3);
+  font-size: 0.85rem;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 10px 14px;
+  position: sticky;
+  bottom: 0;
+  padding: 8px 0;
+}
+.score {
+  margin-right: auto;
+  color: var(--aqua);
+  font-weight: 600;
+}
+
+.question {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  display: grid;
+  gap: 8px;
+  min-width: 0;
+}
+.legend {
+  padding: 0;
+  margin-bottom: 6px;
+  font-weight: 600;
+  line-height: 1.45;
+}
+.options {
+  display: grid;
+  gap: 8px;
+}
+.option {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 14px;
+  border-radius: var(--radius-s);
+  border: 1px solid var(--glass-border);
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0.02) 50%, rgba(0, 0, 0, 0.3));
+  box-shadow: var(--glass-highlight);
+  cursor: pointer;
+  transition: border-color 180ms var(--ease), box-shadow 180ms var(--ease), background 180ms var(--ease);
+}
+.option:hover {
+  border-color: rgba(95, 227, 255, 0.5);
+}
+.option:has(input:focus-visible) {
+  box-shadow: 0 0 0 2px var(--aqua);
+}
+.option input {
+  accent-color: var(--aqua);
+}
+.picked {
+  border-color: var(--aqua);
+  box-shadow: var(--glass-highlight), 0 0 14px rgba(95, 227, 255, 0.35);
+}
+.right {
+  border-color: var(--success);
+  box-shadow: var(--glass-highlight), 0 0 14px rgba(93, 255, 176, 0.35);
+}
+.wrong {
+  border-color: var(--danger);
+  box-shadow: var(--glass-highlight), 0 0 14px rgba(255, 107, 125, 0.35);
+}
+.explanation {
+  margin: 0;
+  color: var(--text-2);
+  font-size: 0.9rem;
+}

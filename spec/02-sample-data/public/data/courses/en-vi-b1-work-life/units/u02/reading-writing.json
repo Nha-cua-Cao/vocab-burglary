@@ -1,0 +1,201 @@
+{
+  "schemaVersion": 1,
+  "id": "u02-rw",
+  "unitId": "u02",
+  "title": "Update on the website project",
+  "textType": "email",
+  "passage": {
+    "title": "Subject: Update on the website project – new launch date",
+    "paragraphs": [
+      "[[a:u02-rw-a1|Dear team,]]",
+      "[[a:u02-rw-a2|I am writing to update you on]] the website project. As you know, we planned to launch the new site on 15 March. Unfortunately, we [[a:u02-rw-a3|have just learned]] that the payment system needs extra security testing, so we have decided to postpone the launch to 29 March.",
+      "Here is what this means for each team. The design team [[a:u02-rw-a4|has already finished]] most of the pages, so they will now focus on the mobile version. The development team has not completed the security tests yet. [[a:u02-rw-a5|If the tests go well, we will be]] ready a few days early. However, if we find serious problems, we will need another week.",
+      "[[a:u02-rw-a6|Could you please]] check your task list and update your deadlines in the project tracker by Friday? If anything is unclear, [[a:u02-rw-a7|would you mind contacting]] Minh, who is in charge of the schedule?",
+      "Thank you for your hard work and patience. [[a:u02-rw-a8|I will follow up with a short meeting on Monday.]]",
+      "[[a:u02-rw-a9|Best regards,]]\nLan Pham\nProject Manager"
+    ]
+  },
+  "annotations": [
+    {
+      "id": "u02-rw-a1",
+      "kind": "structure",
+      "label": "Lời chào trong email",
+      "explanation": "'Dear team,' là lời chào phù hợp khi gửi email cho cả nhóm. Với một người: 'Dear Ms Nguyen,' (trang trọng) hoặc 'Hi Tuan,' (thân mật hơn)."
+    },
+    {
+      "id": "u02-rw-a2",
+      "kind": "structure",
+      "label": "Nêu mục đích ngay câu đầu",
+      "explanation": "'I am writing to update you on…' cho người đọc biết ngay mục đích email. Email công việc tốt luôn nêu mục đích trong 1–2 câu đầu."
+    },
+    {
+      "id": "u02-rw-a3",
+      "kind": "grammar",
+      "label": "Hiện tại hoàn thành + just",
+      "explanation": "'have just learned' — thông tin mới vừa biết, ảnh hưởng trực tiếp tới hiện tại (phải dời lịch).",
+      "grammarId": "u02-g02"
+    },
+    {
+      "id": "u02-rw-a4",
+      "kind": "grammar",
+      "label": "Hiện tại hoàn thành + already",
+      "explanation": "'has already finished' cho thấy nhóm thiết kế đã xong việc sớm, đối lập với 'has not completed … yet' của nhóm lập trình.",
+      "grammarId": "u02-g02"
+    },
+    {
+      "id": "u02-rw-a5",
+      "kind": "grammar",
+      "label": "Câu điều kiện loại 1",
+      "explanation": "Tác giả dùng hai câu điều kiện loại 1 liên tiếp để trình bày hai kịch bản có thể xảy ra — cách viết rõ ràng khi báo cáo rủi ro.",
+      "grammarId": "u02-g03"
+    },
+    {
+      "id": "u02-rw-a6",
+      "kind": "grammar",
+      "label": "Yêu cầu lịch sự",
+      "explanation": "'Could you please…?' biến một chỉ thị thành lời đề nghị lịch sự. Trong email, nên kèm thời hạn cụ thể ('by Friday').",
+      "grammarId": "u02-g01"
+    },
+    {
+      "id": "u02-rw-a7",
+      "kind": "grammar",
+      "label": "Would you mind + V-ing",
+      "explanation": "'would you mind contacting' — cấu trúc rất lịch sự, phù hợp khi nhờ người đọc làm thêm một việc.",
+      "grammarId": "u02-g01"
+    },
+    {
+      "id": "u02-rw-a8",
+      "kind": "structure",
+      "label": "Câu kết: bước tiếp theo",
+      "explanation": "Kết thúc email bằng lời cảm ơn và bước tiếp theo cụ thể giúp người đọc biết điều gì sẽ xảy ra sau đó."
+    },
+    {
+      "id": "u02-rw-a9",
+      "kind": "structure",
+      "label": "Lời chào kết",
+      "explanation": "'Best regards,' là lời chào kết phổ biến, trung tính. Sau đó là tên, chức danh của người gửi."
+    }
+  ],
+  "comprehension": {
+    "instructions": "Đọc email và chọn đáp án đúng.",
+    "questions": [
+      {
+        "id": "u02-rw-q1",
+        "question": "Why has the launch been postponed?",
+        "answer": "The payment system needs extra security testing.",
+        "distractors": [
+          "The design team has not finished the pages.",
+          "The client asked for a new design.",
+          "The project manager is on holiday."
+        ],
+        "explanation": "Đoạn 2: '…the payment system needs extra security testing, so we have decided to postpone the launch'."
+      },
+      {
+        "id": "u02-rw-q2",
+        "question": "What is the new launch date?",
+        "answer": "29 March",
+        "distractors": [
+          "15 March",
+          "This Friday",
+          "Next Monday"
+        ],
+        "explanation": "'…postpone the launch to 29 March.'"
+      },
+      {
+        "id": "u02-rw-q3",
+        "question": "What will the design team focus on now?",
+        "answer": "The mobile version",
+        "distractors": [
+          "Security testing",
+          "The project tracker",
+          "The payment system"
+        ],
+        "explanation": "'…so they will now focus on the mobile version.'"
+      },
+      {
+        "id": "u02-rw-q4",
+        "question": "What will happen if the tests go well?",
+        "answer": "The team will be ready a few days early.",
+        "distractors": [
+          "The launch will be cancelled.",
+          "They will need another week.",
+          "Minh will change the schedule."
+        ],
+        "explanation": "'If the tests go well, we will be ready a few days early.'"
+      },
+      {
+        "id": "u02-rw-q5",
+        "question": "What should staff do by Friday?",
+        "answer": "Update their deadlines in the project tracker.",
+        "distractors": [
+          "Contact the client.",
+          "Finish the security tests.",
+          "Attend a meeting with Lan."
+        ],
+        "explanation": "'Could you please check your task list and update your deadlines in the project tracker by Friday?'"
+      }
+    ]
+  },
+  "writing": {
+    "format": "email",
+    "prompt": "Bạn là trưởng nhóm dự án. Khách hàng (Mr Brown) vừa đề nghị dời cuộc họp tuần sau. Viết email trả lời bằng tiếng Anh để: (1) xác nhận bạn đã nhận được yêu cầu, (2) đề xuất hai thời gian mới, (3) giải thích điều gì sẽ xảy ra nếu cuộc họp bị dời quá muộn, (4) lịch sự nhờ khách hàng xác nhận lại.",
+    "requirements": [
+      "Có dòng tiêu đề (Subject).",
+      "Có lời chào và lời chào kết phù hợp.",
+      "Nêu mục đích ở câu đầu.",
+      "Có ít nhất một yêu cầu lịch sự.",
+      "Dùng hiện tại hoàn thành và câu điều kiện loại 1.",
+      "Trả lời đủ 4 ý."
+    ],
+    "wordCount": {
+      "min": 120,
+      "max": 180
+    },
+    "modelAnswer": "Subject: New time for our project meeting\n\nDear Mr Brown,\n\nThank you for your email. I have just received your request to postpone next week's meeting, and we are happy to find a new time.\n\nWe can propose two options: Thursday 21 March at 10 a.m. or Friday 22 March at 2 p.m. Our team has already prepared the slides and the updated budget, so either day works well for us.\n\nHowever, please note that the launch deadline is 29 March. If we meet later than 22 March, we will not have enough time to make the final changes before the launch.\n\nCould you confirm which option suits you best by Monday? If neither time is convenient, would you mind suggesting another slot this week?\n\nI look forward to hearing from you.\n\nBest regards,\nHa Tran\nProject Lead",
+    "rubric": [
+      {
+        "id": "u02-rw-wr-r1",
+        "criterion": "Có dòng tiêu đề (Subject) rõ ràng.",
+        "aiCheck": "The email has a clear, relevant subject line."
+      },
+      {
+        "id": "u02-rw-wr-r2",
+        "criterion": "Có lời chào và lời chào kết phù hợp với email công việc.",
+        "aiCheck": "The email has an appropriate greeting (e.g. 'Dear Mr Brown,') and an appropriate closing (e.g. 'Best regards,' + name)."
+      },
+      {
+        "id": "u02-rw-wr-r3",
+        "criterion": "Nêu mục đích ngay ở phần đầu email.",
+        "aiCheck": "The purpose of the email (responding to the request to postpone) is stated in the first one or two sentences of the body."
+      },
+      {
+        "id": "u02-rw-wr-r4",
+        "criterion": "Có ít nhất một yêu cầu lịch sự.",
+        "aiCheck": "The email contains at least one polite request using 'Could you…?' or 'Would you mind + -ing?'.",
+        "grammarId": "u02-g01"
+      },
+      {
+        "id": "u02-rw-wr-r5",
+        "criterion": "Dùng hiện tại hoàn thành (just / already / yet).",
+        "aiCheck": "The email uses the present perfect correctly at least once, ideally with just, already or yet.",
+        "grammarId": "u02-g02"
+      },
+      {
+        "id": "u02-rw-wr-r6",
+        "criterion": "Dùng câu điều kiện loại 1 để giải thích hệ quả.",
+        "aiCheck": "The email uses a correct first conditional sentence to explain what will happen if the meeting is postponed too late.",
+        "grammarId": "u02-g03"
+      },
+      {
+        "id": "u02-rw-wr-r7",
+        "criterion": "Trả lời đủ 4 ý của đề bài.",
+        "aiCheck": "The email covers all four tasks: acknowledges the request, proposes two new times, explains the consequence of a late postponement, politely asks the client to confirm."
+      },
+      {
+        "id": "u02-rw-wr-r8",
+        "criterion": "Độ dài 120–180 từ.",
+        "aiCheck": "The email body is between 120 and 180 words (allow ±10 words)."
+      }
+    ]
+  }
+}

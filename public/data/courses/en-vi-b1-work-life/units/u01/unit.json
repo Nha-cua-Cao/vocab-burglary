@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "u01",
+  "courseId": "en-vi-b1-work-life",
+  "number": 1,
+  "title": "Daily Routines & Changing Habits",
+  "titleTranslation": "Thói quen hằng ngày & sự thay đổi",
+  "description": "Nói và viết về thói quen hiện tại, thói quen trong quá khứ và so sánh cuộc sống trước đây với bây giờ.",
+  "learningGoals": [
+    "Phân biệt thì hiện tại đơn (thói quen) và hiện tại tiếp diễn (tình huống tạm thời).",
+    "Dùng 'used to' để nói về thói quen trong quá khứ.",
+    "So sánh có mức độ với much / far / a lot / a bit + so sánh hơn.",
+    "Kể lại sự thay đổi trong thói quen hằng ngày một cách mạch lạc."
+  ],
+  "status": "ready",
+  "files": {
+    "vocabulary": "vocabulary.json",
+    "grammar": "grammar.json",
+    "exercises": "exercises.json",
+    "listeningSpeaking": "listening-speaking.json",
+    "readingWriting": "reading-writing.json"
+  }
+}

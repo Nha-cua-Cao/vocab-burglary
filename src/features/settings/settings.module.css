@@ -1,0 +1,55 @@
+.form {
+  display: grid;
+  gap: 16px;
+}
+.field {
+  display: grid;
+  gap: 6px;
+}
+.label {
+  font-size: 0.85rem;
+  color: var(--text-2);
+}
+.select {
+  height: 36px;
+  padding: 0 12px;
+  border-radius: 999px;
+  border: 1px solid var(--glass-border);
+  background: rgba(0, 0, 0, 0.5);
+  color: var(--text-1);
+  font: inherit;
+}
+.select:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 2px var(--aqua);
+}
+.select option {
+  background: var(--bg-1);
+  color: var(--text-1);
+}
+.section {
+  display: grid;
+  gap: 10px;
+  padding-top: 12px;
+  border-top: 1px solid var(--glass-border);
+}
+.sectionTitle {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--text-2);
+}
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.hint {
+  margin: 0;
+  font-size: 0.85rem;
+  color: var(--text-3);
+}
+.check {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}

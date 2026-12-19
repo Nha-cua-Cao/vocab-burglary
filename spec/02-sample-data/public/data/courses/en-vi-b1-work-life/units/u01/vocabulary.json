@@ -1,0 +1,616 @@
+{
+  "schemaVersion": 1,
+  "unitId": "u01",
+  "items": [
+    {
+      "id": "u01-v01",
+      "term": "commute",
+      "partOfSpeech": "noun / verb",
+      "ipa": "/kəˈmjuːt/",
+      "meaning": "quãng đường đi làm; đi làm (xa) hằng ngày",
+      "relatedForms": [
+        "commutes",
+        "commuted",
+        "commuting",
+        "commuter"
+      ],
+      "examples": [
+        {
+          "id": "u01-v01-e1",
+          "text": "My [[w|commute|commute]] [[g|is taking|take]] longer this month because they are repairing the bridge.",
+          "translation": "Tháng này quãng đường đi làm của tôi mất nhiều thời gian hơn vì người ta đang sửa cây cầu.",
+          "grammarId": "u01-g01",
+          "role": "flashcard"
+        },
+        {
+          "id": "u01-v01-e2",
+          "text": "I [[g|used to|use]] [[w|commute|commute]] by motorbike, but now I take the bus.",
+          "translation": "Tôi từng đi làm bằng xe máy, nhưng giờ tôi đi xe buýt.",
+          "grammarId": "u01-g02",
+          "role": "exercise"
+        },
+        {
+          "id": "u01-v01-e3",
+          "text": "Her [[w|commute|commute]] is [[g|much shorter than|short]] mine because she lives near the office.",
+          "translation": "Quãng đường đi làm của cô ấy ngắn hơn của tôi nhiều vì cô ấy sống gần văn phòng.",
+          "grammarId": "u01-g03",
+          "role": "exercise"
+        },
+        {
+          "id": "u01-v01-e4",
+          "text": "He [[w|commutes|commute]] two hours a day, so he [[g|usually listens|usually / listen]] to podcasts on the train.",
+          "translation": "Anh ấy mất hai tiếng đi làm mỗi ngày nên anh ấy thường nghe podcast trên tàu.",
+          "grammarId": "u01-g01",
+          "role": "exercise"
+        }
+      ]
+    },
+    {
+      "id": "u01-v02",
+      "term": "rush hour",
+      "partOfSpeech": "noun",
+      "ipa": "/ˈrʌʃ ˌaʊə(r)/",
+      "meaning": "giờ cao điểm",
+      "relatedForms": [],
+      "examples": [
+        {
+          "id": "u01-v02-e1",
+          "text": "Traffic during [[w|rush hour|rush hour]] was [[g|far worse than|bad]] I expected.",
+          "translation": "Giao thông vào giờ cao điểm tệ hơn tôi nghĩ rất nhiều.",
+          "grammarId": "u01-g03",
+          "role": "flashcard"
+        },
+        {
+          "id": "u01-v02-e2",
+          "text": "I [[g|usually leave|usually / leave]] home before [[w|rush hour|rush hour]] to avoid the traffic jams.",
+          "translation": "Tôi thường rời nhà trước giờ cao điểm để tránh kẹt xe.",
+          "grammarId": "u01-g01",
+          "role": "exercise"
+        },
+        {
+          "id": "u01-v02-e3",
+          "text": "We [[g|used to get|get]] stuck in [[w|rush hour|rush hour]] traffic every morning.",
+          "translation": "Chúng tôi từng bị kẹt xe giờ cao điểm mỗi sáng.",
+          "grammarId": "u01-g02",
+          "role": "exercise"
+        },
+        {
+          "id": "u01-v02-e4",
+          "text": "The trains [[g|are running|run]] more often during [[w|rush hour|rush hour]] this week.",
+          "translation": "Tuần này tàu đang chạy dày chuyến hơn vào giờ cao điểm.",
+          "grammarId": "u01-g01",
+          "role": "exercise"
+        }
+      ]
+    },
+    {
+      "id": "u01-v03",
+      "term": "routine",
+      "partOfSpeech": "noun",
+      "ipa": "/ruːˈtiːn/",
+      "meaning": "lịch sinh hoạt, nếp sinh hoạt hằng ngày",
+      "relatedForms": [
+        "routines"
+      ],
+      "examples": [
+        {
+          "id": "u01-v03-e1",
+          "text": "My morning [[w|routine|routine]] [[g|usually starts|usually / start]] with a glass of water and a short walk.",
+          "translation": "Nếp sinh hoạt buổi sáng của tôi thường bắt đầu bằng một ly nước và một cuộc đi bộ ngắn.",
+          "grammarId": "u01-g01",
+          "role": "flashcard"
+        },
+        {
+          "id": "u01-v03-e2",
+          "text": "I [[g|used to have|have]] a very strict [[w|routine|routine]] when I was a student.",
+          "translation": "Hồi còn là sinh viên, tôi từng có một lịch sinh hoạt rất nghiêm ngặt.",
+          "grammarId": "u01-g02",
+          "role": "exercise"
+        },
+        {
+          "id": "u01-v03-e3",
+          "text": "Working from home makes my [[w|routine|routine]] [[g|a lot more relaxed than|relaxed]] before.",
+          "translation": "Làm việc ở nhà khiến lịch sinh hoạt của tôi thoải mái hơn trước rất nhiều.",
+          "grammarId": "u01-g03",
+          "role": "exercise"
+        },
+        {
+          "id": "u01-v03-e4",
+          "text": "She [[g|is changing|change]] her [[w|routine|routine]] because she has a new baby.",
+          "translation": "Cô ấy đang thay đổi lịch sinh hoạt vì mới có em bé.",
+          "grammarId": "u01-g01",
+          "role": "exercise"
+        }
+      ]
+    },
+    {
+      "id": "u01-v04",
+      "term": "flexible",
+      "partOfSpeech": "adjective",
+      "ipa": "/ˈfleksəbl/",
+      "meaning": "linh hoạt",
+      "relatedForms": [
+        "flexibility"
+      ],
+      "examples": [
+        {
+          "id": "u01-v04-e1",
+          "text": "Our company [[g|is becoming|become]] more [[w|flexible|flexible]] about working hours.",
+          "translation": "Công ty chúng tôi đang trở nên linh hoạt hơn về giờ làm việc.",
+          "grammarId": "u01-g01",
+          "role": "flashcard"
+        },
+        {
+          "id": "u01-v04-e2",
+          "text": "My new schedule is [[g|far less stressful than|stressful]] my old one because it is [[w|flexible|flexible]].",
+          "translation": "Lịch làm việc mới của tôi đỡ căng thẳng hơn lịch cũ rất nhiều vì nó linh hoạt.",
+          "grammarId": "u01-g03",
+          "role": "exercise"
+        },
+        {
+          "id": "u01-v04-e3",
+          "text": "Managers [[g|didn't use to be|not / be]] so [[w|flexible|flexible]] about remote work.",
+          "translation": "Trước đây các quản lý không linh hoạt như vậy với việc làm từ xa.",
+          "grammarId": "u01-g02",
+          "role": "exercise"
+        },
+        {
+          "id": "u01-v04-e4",
+          "text": "I need a [[w|flexible|flexible]] plan because my children [[g|finish|finish]] school at different times.",
+          "translation": "Tôi cần một kế hoạch linh hoạt vì các con tôi tan học vào những giờ khác nhau.",
+          "grammarId": "u01-g01",
+          "role": "exercise"
+        }
+      ]
+    },
+    {
+      "id": "u01-v05",
+      "term": "punctual",
+      "partOfSpeech": "adjective",
+      "ipa": "/ˈpʌŋktʃuəl/",
+      "meaning": "đúng giờ",
+      "relatedForms": [
+        "punctuality"
+      ],
+      "examples": [
+        {
+          "id": "u01-v05-e1",
+          "text": "Tom [[g|is always|always / be]] [[w|punctual|punctual]], so we never wait for him.",
+          "translation": "Tom luôn đúng giờ nên chúng tôi không bao giờ phải đợi anh ấy.",
+          "grammarId": "u01-g01",
+          "role": "flashcard"
+        },
+        {
+          "id": "u01-v05-e2",
+          "text": "I [[g|used to be|be]] less [[w|punctual|punctual]] before I bought an alarm clock.",
+          "translation": "Tôi từng hay trễ giờ hơn trước khi mua đồng hồ báo thức.",
+          "grammarId": "u01-g02",
+          "role": "exercise"
+        },
+        {
+          "id": "u01-v05-e3",
+          "text": "The new bus service is [[g|a bit more reliable than|reliable]] the old one, so I am more [[w|punctual|punctual]] now.",
+          "translation": "Tuyến xe buýt mới đáng tin cậy hơn tuyến cũ một chút nên giờ tôi đúng giờ hơn.",
+          "grammarId": "u01-g03",
+          "role": "exercise"
+        },
+        {
+          "id": "u01-v05-e4",
+          "text": "Our manager [[g|is trying|try]] to be more [[w|punctual|punctual]] for meetings this month.",
+          "translation": "Tháng này quản lý của chúng tôi đang cố gắng đến họp đúng giờ hơn.",
+          "grammarId": "u01-g01",
+          "role": "exercise"
+        }
+      ]
+    },
+    {
+      "id": "u01-v06",
+      "term": "exhausted",
+      "partOfSpeech": "adjective",
+      "ipa": "/ɪɡˈzɔːstɪd/",
+      "meaning": "kiệt sức",
+      "relatedForms": [
+        "exhausting",
+        "exhaustion"
+      ],
+      "examples": [
+        {
+          "id": "u01-v06-e1",
+          "text": "I [[g|used to feel|feel]] [[w|exhausted|exhausted]] after work, but now I take short breaks.",
+          "translation": "Tôi từng thấy kiệt sức sau giờ làm, nhưng giờ tôi nghỉ giải lao ngắn.",
+          "grammarId": "u01-g02",
+          "role": "flashcard"
+        },
+        {
+          "id": "u01-v06-e2",
+          "text": "She looks [[w|exhausted|exhausted]] because she [[g|is working|work]] two jobs at the moment.",
+          "translation": "Cô ấy trông kiệt sức vì hiện cô ấy đang làm hai công việc.",
+          "grammarId": "u01-g01",
+          "role": "exercise"
+        },
+        {
+          "id": "u01-v06-e3",
+          "text": "After the long trip, I felt [[w|exhausted|exhausted]], but my kids were [[g|much more energetic than|energetic]] me.",
+          "translation": "Sau chuyến đi dài, tôi thấy kiệt sức, nhưng các con tôi thì tràn đầy năng lượng hơn tôi nhiều.",
+          "grammarId": "u01-g03",
+          "role": "exercise"
+        },
+        {
+          "id": "u01-v06-e4",
+          "text": "He [[g|never works|never / work]] late because he gets [[w|exhausted|exhausted]] easily.",
+          "translation": "Anh ấy không bao giờ làm việc muộn vì anh ấy dễ bị kiệt sức.",
+          "grammarId": "u01-g01",
+          "role": "exercise"
+        }
+      ]
+    },
+    {
+      "id": "u01-v07",
+      "term": "productive",
+      "partOfSpeech": "adjective",
+      "ipa": "/prəˈdʌktɪv/",
+      "meaning": "làm việc hiệu quả, năng suất",
+      "relatedForms": [
+        "productivity"
+      ],
+      "examples": [
+        {
+          "id": "u01-v07-e1",
+          "text": "I feel [[w|productive|productive]] in the morning, so I [[g|always do|always / do]] difficult tasks first.",
+          "translation": "Tôi làm việc năng suất vào buổi sáng nên tôi luôn làm những việc khó trước.",
+          "grammarId": "u01-g01",
+          "role": "flashcard"
+        },
+        {
+          "id": "u01-v07-e2",
+          "text": "Short meetings keep the team [[w|productive|productive]]; long meetings are [[g|far less useful than|useful]] people think.",
+          "translation": "Họp ngắn giúp nhóm làm việc năng suất; họp dài kém hữu ích hơn mọi người nghĩ rất nhiều.",
+          "grammarId": "u01-g03",
+          "role": "exercise"
+        },
+        {
+          "id": "u01-v07-e3",
+          "text": "I [[g|used to spend|spend]] hours on email, which wasn't very [[w|productive|productive]].",
+          "translation": "Tôi từng dành hàng giờ cho email, điều đó không hiệu quả lắm.",
+          "grammarId": "u01-g02",
+          "role": "exercise"
+        },
+        {
+          "id": "u01-v07-e4",
+          "text": "We [[g|are testing|test]] a four-day week to see if people are more [[w|productive|productive]].",
+          "translation": "Chúng tôi đang thử nghiệm tuần làm việc bốn ngày để xem mọi người có năng suất hơn không.",
+          "grammarId": "u01-g01",
+          "role": "exercise"
+        }
+      ]
+    },
+    {
+      "id": "u01-v08",
+      "term": "crowded",
+      "partOfSpeech": "adjective",
+      "ipa": "/ˈkraʊdɪd/",
+      "meaning": "đông đúc",
+      "relatedForms": [
+        "crowd"
+      ],
+      "examples": [
+        {
+          "id": "u01-v08-e1",
+          "text": "The metro [[g|is getting|get]] more [[w|crowded|crowded]] every year.",
+          "translation": "Tàu điện ngầm ngày càng đông hơn mỗi năm.",
+          "grammarId": "u01-g01",
+          "role": "flashcard"
+        },
+        {
+          "id": "u01-v08-e2",
+          "text": "This café [[g|used to be|be]] quiet, but now it is always [[w|crowded|crowded]].",
+          "translation": "Quán cà phê này từng yên tĩnh, nhưng giờ lúc nào cũng đông.",
+          "grammarId": "u01-g02",
+          "role": "exercise"
+        },
+        {
+          "id": "u01-v08-e3",
+          "text": "Buses are [[w|crowded|crowded]] at 7 a.m., but the first bus is [[g|a lot emptier than|empty]] the later ones.",
+          "translation": "Xe buýt rất đông lúc 7 giờ sáng, nhưng chuyến đầu tiên vắng hơn các chuyến sau nhiều.",
+          "grammarId": "u01-g03",
+          "role": "exercise"
+        },
+        {
+          "id": "u01-v08-e4",
+          "text": "I [[g|don't go|not / go]] to the supermarket on Sundays because it is too [[w|crowded|crowded]].",
+          "translation": "Tôi không đi siêu thị vào Chủ nhật vì quá đông.",
+          "grammarId": "u01-g01",
+          "role": "exercise"
+        }
+      ]
+    },
+    {
+      "id": "u01-v09",
+      "term": "reliable",
+      "partOfSpeech": "adjective",
+      "ipa": "/rɪˈlaɪəbl/",
+      "meaning": "đáng tin cậy",
+      "relatedForms": [
+        "reliability",
+        "rely on"
+      ],
+      "examples": [
+        {
+          "id": "u01-v09-e1",
+          "text": "This app is [[w|reliable|reliable]]; it [[g|always shows|always / show]] the correct bus times.",
+          "translation": "Ứng dụng này rất đáng tin cậy; nó luôn hiển thị đúng giờ xe buýt.",
+          "grammarId": "u01-g01",
+          "role": "flashcard"
+        },
+        {
+          "id": "u01-v09-e2",
+          "text": "My old car [[g|used to break|break]] down a lot, so it wasn't [[w|reliable|reliable]].",
+          "translation": "Chiếc xe cũ của tôi từng hỏng thường xuyên nên nó không đáng tin cậy.",
+          "grammarId": "u01-g02",
+          "role": "exercise"
+        },
+        {
+          "id": "u01-v09-e3",
+          "text": "Trains are [[w|reliable|reliable]] here, and they are [[g|much faster than|fast]] buses.",
+          "translation": "Ở đây tàu rất đáng tin cậy, và chúng nhanh hơn xe buýt nhiều.",
+          "grammarId": "u01-g03",
+          "role": "exercise"
+        },
+        {
+          "id": "u01-v09-e4",
+          "text": "We [[g|are looking|look]] for a [[w|reliable|reliable]] supplier at the moment.",
+          "translation": "Hiện chúng tôi đang tìm một nhà cung cấp đáng tin cậy.",
+          "grammarId": "u01-g01",
+          "role": "exercise"
+        }
+      ]
+    },
+    {
+      "id": "u01-v10",
+      "term": "habit",
+      "partOfSpeech": "noun",
+      "ipa": "/ˈhæbɪt/",
+      "meaning": "thói quen",
+      "relatedForms": [
+        "habits",
+        "habitual"
+      ],
+      "examples": [
+        {
+          "id": "u01-v10-e1",
+          "text": "I [[g|used to check|check]] my phone in bed, but I stopped that bad [[w|habit|habit]].",
+          "translation": "Tôi từng xem điện thoại trên giường, nhưng tôi đã bỏ thói quen xấu đó.",
+          "grammarId": "u01-g02",
+          "role": "flashcard"
+        },
+        {
+          "id": "u01-v10-e2",
+          "text": "Reading before bed is a good [[w|habit|habit]] that [[g|helps|help]] me sleep.",
+          "translation": "Đọc sách trước khi ngủ là một thói quen tốt giúp tôi ngủ ngon.",
+          "grammarId": "u01-g01",
+          "role": "exercise"
+        },
+        {
+          "id": "u01-v10-e3",
+          "text": "Healthy [[w|habits|habit]] are [[g|far easier|easy]] to keep when you start small.",
+          "translation": "Thói quen lành mạnh dễ duy trì hơn nhiều khi bạn bắt đầu từ việc nhỏ.",
+          "grammarId": "u01-g03",
+          "role": "exercise"
+        },
+        {
+          "id": "u01-v10-e4",
+          "text": "He [[g|is trying|try]] to break the [[w|habit|habit]] of eating late at night.",
+          "translation": "Anh ấy đang cố bỏ thói quen ăn khuya.",
+          "grammarId": "u01-g01",
+          "role": "exercise"
+        }
+      ]
+    },
+    {
+      "id": "u01-v11",
+      "term": "priority",
+      "partOfSpeech": "noun",
+      "ipa": "/praɪˈɒrəti/",
+      "meaning": "điều ưu tiên",
+      "relatedForms": [
+        "priorities",
+        "prioritise"
+      ],
+      "examples": [
+        {
+          "id": "u01-v11-e1",
+          "text": "Right now my health [[g|is becoming|become]] my top [[w|priority|priority]].",
+          "translation": "Hiện tại sức khỏe đang trở thành ưu tiên hàng đầu của tôi.",
+          "grammarId": "u01-g01",
+          "role": "flashcard"
+        },
+        {
+          "id": "u01-v11-e2",
+          "text": "Money [[g|used to be|be]] my main [[w|priority|priority]], but now I value free time.",
+          "translation": "Tiền từng là ưu tiên chính của tôi, nhưng giờ tôi coi trọng thời gian rảnh.",
+          "grammarId": "u01-g02",
+          "role": "exercise"
+        },
+        {
+          "id": "u01-v11-e3",
+          "text": "For our team, quality is a [[g|much higher|high]] [[w|priority|priority]] than speed.",
+          "translation": "Với nhóm chúng tôi, chất lượng là ưu tiên cao hơn nhiều so với tốc độ.",
+          "grammarId": "u01-g03",
+          "role": "exercise"
+        },
+        {
+          "id": "u01-v11-e4",
+          "text": "I [[g|write|write]] down my three [[w|priorities|priority]] every morning.",
+          "translation": "Mỗi sáng tôi viết ra ba việc ưu tiên của mình.",
+          "grammarId": "u01-g01",
+          "role": "exercise"
+        }
+      ]
+    },
+    {
+      "id": "u01-v12",
+      "term": "cut down on",
+      "partOfSpeech": "phrasal verb",
+      "ipa": "/kʌt daʊn ɒn/",
+      "meaning": "cắt giảm (lượng dùng)",
+      "relatedForms": [
+        "cuts down on",
+        "cutting down on"
+      ],
+      "examples": [
+        {
+          "id": "u01-v12-e1",
+          "text": "I [[g|am trying|try]] to [[w|cut down on|cut down on]] coffee this month.",
+          "translation": "Tháng này tôi đang cố gắng uống ít cà phê lại.",
+          "grammarId": "u01-g01",
+          "role": "flashcard"
+        },
+        {
+          "id": "u01-v12-e2",
+          "text": "My father [[g|used to smoke|smoke]] a lot, but he [[w|cut down on|cut down on]] cigarettes last year.",
+          "translation": "Bố tôi từng hút thuốc rất nhiều, nhưng năm ngoái ông đã hút ít lại.",
+          "grammarId": "u01-g02",
+          "role": "exercise"
+        },
+        {
+          "id": "u01-v12-e3",
+          "text": "If you [[w|cut down on|cut down on]] sugar, you will feel [[g|much healthier|healthy]].",
+          "translation": "Nếu bạn ăn ít đường lại, bạn sẽ thấy khỏe hơn nhiều.",
+          "grammarId": "u01-g03",
+          "role": "exercise"
+        },
+        {
+          "id": "u01-v12-e4",
+          "text": "Doctors [[g|usually advise|usually / advise]] people to [[w|cut down on|cut down on]] salt.",
+          "translation": "Bác sĩ thường khuyên mọi người ăn ít muối lại.",
+          "grammarId": "u01-g01",
+          "role": "exercise"
+        }
+      ]
+    },
+    {
+      "id": "u01-v13",
+      "term": "take up",
+      "partOfSpeech": "phrasal verb",
+      "ipa": "/teɪk ʌp/",
+      "meaning": "bắt đầu (một sở thích, môn thể thao)",
+      "relatedForms": [
+        "took up",
+        "taken up",
+        "taking up"
+      ],
+      "examples": [
+        {
+          "id": "u01-v13-e1",
+          "text": "I [[w|took up|take up]] yoga last year, and now I [[g|go|go]] to class twice a week.",
+          "translation": "Năm ngoái tôi bắt đầu tập yoga, và giờ tôi đi học hai buổi mỗi tuần.",
+          "grammarId": "u01-g01",
+          "role": "flashcard"
+        },
+        {
+          "id": "u01-v13-e2",
+          "text": "She [[g|didn't use to exercise|not / exercise]], but she [[w|took up|take up]] running in 2023.",
+          "translation": "Trước đây cô ấy không tập thể dục, nhưng cô ấy bắt đầu chạy bộ từ năm 2023.",
+          "grammarId": "u01-g02",
+          "role": "exercise"
+        },
+        {
+          "id": "u01-v13-e3",
+          "text": "Cycling is [[g|a lot cheaper than|cheap]] golf, so I [[w|took up|take up]] cycling.",
+          "translation": "Đạp xe rẻ hơn chơi golf nhiều, nên tôi chọn đạp xe.",
+          "grammarId": "u01-g03",
+          "role": "exercise"
+        },
+        {
+          "id": "u01-v13-e4",
+          "text": "My brother [[g|is thinking|think]] about [[w|taking up|take up]] the guitar.",
+          "translation": "Anh trai tôi đang tính bắt đầu học guitar.",
+          "grammarId": "u01-g01",
+          "role": "exercise"
+        }
+      ]
+    },
+    {
+      "id": "u01-v14",
+      "term": "wind down",
+      "partOfSpeech": "phrasal verb",
+      "ipa": "/waɪnd daʊn/",
+      "meaning": "thư giãn, xả hơi (sau khi làm việc căng thẳng)",
+      "relatedForms": [
+        "winds down",
+        "wound down"
+      ],
+      "examples": [
+        {
+          "id": "u01-v14-e1",
+          "text": "I [[g|often listen|often / listen]] to music to [[w|wind down|wind down]] after work.",
+          "translation": "Tôi thường nghe nhạc để thư giãn sau giờ làm.",
+          "grammarId": "u01-g01",
+          "role": "flashcard"
+        },
+        {
+          "id": "u01-v14-e2",
+          "text": "We [[g|used to watch|watch]] TV to [[w|wind down|wind down]], but now we read.",
+          "translation": "Chúng tôi từng xem TV để thư giãn, nhưng giờ chúng tôi đọc sách.",
+          "grammarId": "u01-g02",
+          "role": "exercise"
+        },
+        {
+          "id": "u01-v14-e3",
+          "text": "A walk helps me [[w|wind down|wind down]] [[g|more quickly than|quickly]] a movie does.",
+          "translation": "Đi dạo giúp tôi thư giãn nhanh hơn xem phim.",
+          "grammarId": "u01-g03",
+          "role": "exercise"
+        },
+        {
+          "id": "u01-v14-e4",
+          "text": "She [[g|is learning|learn]] to [[w|wind down|wind down]] without checking her phone.",
+          "translation": "Cô ấy đang tập thư giãn mà không cần xem điện thoại.",
+          "grammarId": "u01-g01",
+          "role": "exercise"
+        }
+      ]
+    },
+    {
+      "id": "u01-v15",
+      "term": "efficient",
+      "partOfSpeech": "adjective",
+      "ipa": "/ɪˈfɪʃnt/",
+      "meaning": "hiệu quả (không lãng phí thời gian, công sức)",
+      "relatedForms": [
+        "efficiency",
+        "efficiently"
+      ],
+      "examples": [
+        {
+          "id": "u01-v15-e1",
+          "text": "Online forms are [[w|efficient|efficient]] because they [[g|save|save]] everyone a lot of time.",
+          "translation": "Biểu mẫu trực tuyến rất hiệu quả vì chúng giúp mọi người tiết kiệm nhiều thời gian.",
+          "grammarId": "u01-g01",
+          "role": "flashcard"
+        },
+        {
+          "id": "u01-v15-e2",
+          "text": "The old process [[g|used to take|take]] three days; the new one is more [[w|efficient|efficient]].",
+          "translation": "Quy trình cũ từng mất ba ngày; quy trình mới hiệu quả hơn.",
+          "grammarId": "u01-g02",
+          "role": "exercise"
+        },
+        {
+          "id": "u01-v15-e3",
+          "text": "Electric buses are [[w|efficient|efficient]] and [[g|much quieter than|quiet]] diesel ones.",
+          "translation": "Xe buýt điện vận hành hiệu quả và êm hơn nhiều so với xe chạy dầu.",
+          "grammarId": "u01-g03",
+          "role": "exercise"
+        },
+        {
+          "id": "u01-v15-e4",
+          "text": "We [[g|are making|make]] our meetings more [[w|efficient|efficient]] by using a clear agenda.",
+          "translation": "Chúng tôi đang làm cho các cuộc họp hiệu quả hơn bằng cách dùng chương trình họp rõ ràng.",
+          "grammarId": "u01-g01",
+          "role": "exercise"
+        }
+      ]
+    }
+  ]
+}

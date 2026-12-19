@@ -1,0 +1,222 @@
+{
+  "schemaVersion": 1,
+  "id": "u01-ls",
+  "unitId": "u01",
+  "title": "How my routine changed",
+  "mode": "monologue",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Minh",
+      "voiceHint": {
+        "gender": "male",
+        "rate": 0.95,
+        "pitch": 1.0
+      }
+    }
+  ],
+  "script": [
+    {
+      "id": "u01-ls-l01",
+      "speaker": "A",
+      "text": "Hi everyone. [[a:u01-ls-a1|Today I want to tell you about]] how my daily [[b|routine]] has changed this year."
+    },
+    {
+      "id": "u01-ls-l02",
+      "speaker": "A",
+      "text": "Two years ago, I [[a:u01-ls-a2|used to leave]] home at six thirty every morning."
+    },
+    {
+      "id": "u01-ls-l03",
+      "speaker": "A",
+      "text": "My [[b|commute]] took more than an hour, and the buses were always [[b|crowded]]."
+    },
+    {
+      "id": "u01-ls-l04",
+      "speaker": "A",
+      "text": "By the time I arrived at the office, I already felt tired."
+    },
+    {
+      "id": "u01-ls-l05",
+      "speaker": "A",
+      "text": "Now things are very different. My company has [[b|flexible]] working hours, so I start work at nine."
+    },
+    {
+      "id": "u01-ls-l06",
+      "speaker": "A",
+      "text": "These days, I [[a:u01-ls-a3|am working]] from home on Mondays and Fridays, because our office is being renovated."
+    },
+    {
+      "id": "u01-ls-l07",
+      "speaker": "A",
+      "text": "My new routine is [[a:u01-ls-a4|much healthier than]] my old one."
+    },
+    {
+      "id": "u01-ls-l08",
+      "speaker": "A",
+      "text": "I go for a short walk after lunch, and in the evening I read to [[b|wind down|winds down]]."
+    },
+    {
+      "id": "u01-ls-l09",
+      "speaker": "A",
+      "text": "Honestly, I am [[a:u01-ls-a5|far more productive than]] before."
+    },
+    {
+      "id": "u01-ls-l10",
+      "speaker": "A",
+      "text": "[[a:u01-ls-a6|So, my advice is simple:]] if you can change your schedule, try it. Small changes can make a big difference."
+    }
+  ],
+  "annotations": [
+    {
+      "id": "u01-ls-a1",
+      "kind": "structure",
+      "label": "Mở đầu bài nói",
+      "explanation": "Câu mở đầu giới thiệu ngay chủ đề. Cấu trúc 'Today I want to tell you about…' giúp người nghe biết bạn sắp nói gì. Khi kể chuyện hay thuyết trình ngắn, hãy luôn có một câu mở đầu như vậy."
+    },
+    {
+      "id": "u01-ls-a2",
+      "kind": "grammar",
+      "label": "used to",
+      "explanation": "'Used to leave' cho thấy đây là thói quen trong quá khứ và hiện nay không còn nữa. Người nói dùng nó để tạo sự tương phản với cuộc sống hiện tại.",
+      "grammarId": "u01-g02"
+    },
+    {
+      "id": "u01-ls-a3",
+      "kind": "grammar",
+      "label": "Hiện tại tiếp diễn (tạm thời)",
+      "explanation": "'I am working from home' dùng thì tiếp diễn vì đây là tình huống tạm thời — chỉ trong lúc văn phòng đang sửa chữa. Nếu là thói quen lâu dài, người nói sẽ dùng 'I work from home'.",
+      "grammarId": "u01-g01"
+    },
+    {
+      "id": "u01-ls-a4",
+      "kind": "grammar",
+      "label": "So sánh có mức độ",
+      "explanation": "'Much healthier than' nhấn mạnh sự khác biệt lớn. Dùng 'much / far / a lot' trước so sánh hơn giúp câu tự nhiên và giàu sắc thái hơn so với chỉ nói 'healthier'.",
+      "grammarId": "u01-g03"
+    },
+    {
+      "id": "u01-ls-a5",
+      "kind": "grammar",
+      "label": "So sánh với 'far'",
+      "explanation": "'Far more productive than' — với tính từ dài (productive) ta dùng 'more', và thêm 'far' để nhấn mạnh. Lưu ý: không nói 'very more productive'.",
+      "grammarId": "u01-g03"
+    },
+    {
+      "id": "u01-ls-a6",
+      "kind": "structure",
+      "label": "Kết bài",
+      "explanation": "Người nói báo hiệu kết thúc bằng 'So, …' và đưa ra một lời khuyên ngắn. Một bài nói tốt nên có câu kết rõ ràng, tóm tắt thông điệp chính.",
+      "pages": [
+        "Người nói báo hiệu kết thúc bằng 'So, …' rồi đưa ra lời khuyên ngắn gọn.",
+        "Một bài nói tốt nên có câu kết rõ ràng, tóm tắt thông điệp chính để người nghe dễ nhớ."
+      ]
+    }
+  ],
+  "dictation": {
+    "instructions": "Nghe và điền 5 từ còn thiếu. Bạn chỉ được nghe 2 lần và không thể tạm dừng.",
+    "maxPlays": 2
+  },
+  "comprehension": {
+    "instructions": "Nghe lại bài và chọn đáp án đúng. Bạn chỉ được nghe 2 lần.",
+    "maxPlays": 2,
+    "questions": [
+      {
+        "id": "u01-ls-q1",
+        "question": "Two years ago, what time did Minh leave home?",
+        "answer": "At 6:30",
+        "distractors": [
+          "At 7:30",
+          "At 9:00",
+          "At 6:00"
+        ],
+        "explanation": "Minh nói: 'I used to leave home at six thirty every morning.'"
+      },
+      {
+        "id": "u01-ls-q2",
+        "question": "Why did he feel tired when he arrived at the office?",
+        "answer": "His commute was long and the buses were crowded.",
+        "distractors": [
+          "He worked late the night before.",
+          "He had to walk to the office.",
+          "He started work at six thirty."
+        ],
+        "explanation": "Anh ấy mất hơn một tiếng đi làm và xe buýt luôn đông, nên đến văn phòng đã mệt."
+      },
+      {
+        "id": "u01-ls-q3",
+        "question": "Why is he working from home on Mondays and Fridays?",
+        "answer": "The office is being renovated.",
+        "distractors": [
+          "He has a new baby.",
+          "The buses are not running.",
+          "His manager asked him to."
+        ],
+        "explanation": "'…because our office is being renovated' — đây là lý do tạm thời, nên anh ấy dùng thì tiếp diễn."
+      },
+      {
+        "id": "u01-ls-q4",
+        "question": "What does he do in the evening?",
+        "answer": "He reads.",
+        "distractors": [
+          "He watches TV.",
+          "He goes for a walk.",
+          "He answers emails."
+        ],
+        "explanation": "Anh ấy đi dạo sau bữa trưa, còn buổi tối thì đọc sách để thư giãn."
+      },
+      {
+        "id": "u01-ls-q5",
+        "question": "What is Minh's main message?",
+        "answer": "Small changes to your schedule can make a big difference.",
+        "distractors": [
+          "Everyone should work from home.",
+          "Public transport is too crowded to use.",
+          "Starting work early is the best way to be productive."
+        ],
+        "explanation": "Câu kết: 'If you can change your schedule, try it. Small changes can make a big difference.'"
+      }
+    ]
+  },
+  "speaking": {
+    "format": "storytelling",
+    "prompt": "Hãy kể (khoảng 1–2 phút) về một thay đổi trong thói quen hằng ngày của bạn: trước đây bạn thường làm gì, hiện tại thế nào, và cuộc sống của bạn tốt hơn hay kém đi ra sao.",
+    "tips": [
+      "Mở đầu bằng một câu giới thiệu chủ đề.",
+      "Dùng 'used to' cho thói quen cũ.",
+      "Dùng 'much / far / a lot + so sánh hơn' để so sánh.",
+      "Kết thúc bằng một câu tóm tắt hoặc lời khuyên."
+    ],
+    "modelAnswer": "I'd like to tell you about how my mornings have changed. When I was at university, I used to wake up at ten and skip breakfast. My routine was a mess, and I often felt exhausted in the afternoon. Now I work for a logistics company, so I get up at six. I usually make a quick breakfast and check the traffic app, because the roads are very crowded during rush hour. These days I'm also cycling to work twice a week. It's much healthier than riding my motorbike, and I feel far more productive in the morning. So, in short, my new routine is busier, but it is a lot better than my old one.",
+    "rubric": [
+      {
+        "id": "u01-ls-sp-r1",
+        "criterion": "Có câu mở đầu giới thiệu chủ đề và câu kết thúc rõ ràng.",
+        "aiCheck": "The response has a clear opening sentence that introduces the topic AND a clear closing sentence that sums up or gives advice."
+      },
+      {
+        "id": "u01-ls-sp-r2",
+        "criterion": "Dùng 'used to' (hoặc 'didn't use to') để nói về thói quen trong quá khứ.",
+        "aiCheck": "The learner uses 'used to' or 'didn't use to' + base verb correctly at least once to describe a past habit.",
+        "grammarId": "u01-g02"
+      },
+      {
+        "id": "u01-ls-sp-r3",
+        "criterion": "Dùng thì hiện tại đơn hoặc hiện tại tiếp diễn để mô tả thói quen hiện tại.",
+        "aiCheck": "The learner describes the current routine using the present simple (habits) or present continuous (temporary situations) appropriately at least once.",
+        "grammarId": "u01-g01"
+      },
+      {
+        "id": "u01-ls-sp-r4",
+        "criterion": "Có ít nhất một câu so sánh có từ chỉ mức độ (much / far / a lot / a bit + so sánh hơn).",
+        "aiCheck": "The learner uses at least one comparative with a modifier such as much, far, a lot, a bit or slightly (e.g. 'much healthier than').",
+        "grammarId": "u01-g03"
+      },
+      {
+        "id": "u01-ls-sp-r5",
+        "criterion": "Dùng ít nhất 2 từ vựng của bài.",
+        "aiCheck": "The learner uses at least two of these unit words naturally: commute, rush hour, routine, flexible, punctual, exhausted, productive, crowded, reliable, habit, priority, cut down on, take up, wind down, efficient."
+      }
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://vocab-burglary.github.io/schemas/locale.schema.json",
+  "title": "UI strings",
+  "description": "public/data/locales/<locale>.json — flat key → string map; {name} placeholders.",
+  "type": "object",
+  "propertyNames": { "pattern": "^[a-zA-Z0-9]+(\\.[a-zA-Z0-9-]+)+$" },
+  "additionalProperties": { "type": "string" }
+}

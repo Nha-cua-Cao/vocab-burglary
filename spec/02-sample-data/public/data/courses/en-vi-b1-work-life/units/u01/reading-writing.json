@@ -1,0 +1,184 @@
+{
+  "schemaVersion": 1,
+  "id": "u01-rw",
+  "unitId": "u01",
+  "title": "Is the Nine-to-Five Disappearing?",
+  "textType": "article",
+  "passage": {
+    "title": "Is the Nine-to-Five Disappearing?",
+    "paragraphs": [
+      "[[a:u01-rw-a1|Working life is changing faster than ever.]] A few years ago, most office workers in big cities [[a:u01-rw-a2|used to start]] at eight or nine and finish at five. Today, many companies offer flexible hours, and some staff work from home several days a week.",
+      "[[a:u01-rw-a3|The biggest benefit is time.]] Without a daily commute, people can sleep longer, exercise or have breakfast with their families. [[a:u01-rw-a4|For example,]] a survey at one technology company in Ho Chi Minh City found that staff who work from home twice a week sleep about forty minutes more each night.",
+      "[[a:u01-rw-a5|However,]] flexible work is not perfect. Some employees say that home is [[a:u01-rw-a6|far more distracting than]] the office, and others miss chatting with their colleagues. Managers also worry that teams are less creative when they rarely meet.",
+      "[[a:u01-rw-a7|In my view,]] the best solution is a balance. Workers are more productive when they can choose where they work, but regular days in the office help teams stay connected. [[a:u01-rw-a8|The nine-to-five may not disappear completely, but it is certainly changing.]]"
+    ],
+    "note": "Bài đọc được biên soạn cho mục đích học tập; số liệu khảo sát là hư cấu."
+  },
+  "annotations": [
+    {
+      "id": "u01-rw-a1",
+      "kind": "structure",
+      "label": "Câu mở bài (hook)",
+      "explanation": "Câu đầu tiên của bài báo nêu một nhận định chung, gây chú ý và giới thiệu chủ đề cho cả bài."
+    },
+    {
+      "id": "u01-rw-a2",
+      "kind": "grammar",
+      "label": "used to",
+      "explanation": "Tác giả dùng 'used to start' để nói về cách làm việc phổ biến trước đây, tạo nền tảng để so sánh với hiện tại ('Today, …').",
+      "grammarId": "u01-g02"
+    },
+    {
+      "id": "u01-rw-a3",
+      "kind": "structure",
+      "label": "Câu chủ đề (topic sentence)",
+      "explanation": "Mỗi đoạn thân bài bắt đầu bằng một câu chủ đề ngắn nêu ý chính. Các câu sau trong đoạn đều giải thích hoặc chứng minh cho câu này."
+    },
+    {
+      "id": "u01-rw-a4",
+      "kind": "structure",
+      "label": "Ví dụ minh họa",
+      "explanation": "'For example' báo hiệu một ví dụ cụ thể (ở đây là kết quả khảo sát) để chứng minh cho câu chủ đề. Bài viết thuyết phục hơn khi có ví dụ."
+    },
+    {
+      "id": "u01-rw-a5",
+      "kind": "discourse",
+      "label": "Từ nối tương phản",
+      "explanation": "'However' mở đầu đoạn nói về mặt trái của vấn đề. Đặt ở đầu câu và theo sau là dấu phẩy."
+    },
+    {
+      "id": "u01-rw-a6",
+      "kind": "grammar",
+      "label": "So sánh có mức độ",
+      "explanation": "'Far more distracting than' nhấn mạnh sự khác biệt lớn giữa ở nhà và ở văn phòng.",
+      "grammarId": "u01-g03"
+    },
+    {
+      "id": "u01-rw-a7",
+      "kind": "discourse",
+      "label": "Nêu quan điểm",
+      "explanation": "'In my view' cho người đọc biết đây là ý kiến của tác giả. Các cách khác: 'In my opinion', 'I believe that…'."
+    },
+    {
+      "id": "u01-rw-a8",
+      "kind": "structure",
+      "label": "Câu kết bài",
+      "explanation": "Câu cuối nhắc lại chủ đề của tiêu đề và đưa ra kết luận cân bằng. Một bài báo tốt nên khép lại bằng một câu đọng lại trong đầu người đọc."
+    }
+  ],
+  "comprehension": {
+    "instructions": "Đọc bài và chọn đáp án đúng.",
+    "questions": [
+      {
+        "id": "u01-rw-q1",
+        "question": "What did most office workers in big cities use to do?",
+        "answer": "Start at eight or nine and finish at five.",
+        "distractors": [
+          "Work from home several days a week.",
+          "Choose their own working hours.",
+          "Work only four days a week."
+        ],
+        "explanation": "Đoạn 1: '…most office workers in big cities used to start at eight or nine and finish at five.'"
+      },
+      {
+        "id": "u01-rw-q2",
+        "question": "According to the article, what is the biggest benefit of flexible work?",
+        "answer": "Saving time",
+        "distractors": [
+          "Earning more money",
+          "Meeting more colleagues",
+          "Having a bigger office"
+        ],
+        "explanation": "Câu chủ đề đoạn 2: 'The biggest benefit is time.'"
+      },
+      {
+        "id": "u01-rw-q3",
+        "question": "What did the survey find?",
+        "answer": "Staff who work from home twice a week sleep about forty minutes more.",
+        "distractors": [
+          "Most workers want to work from home every day.",
+          "People who commute exercise more.",
+          "Workers sleep less when they work from home."
+        ],
+        "explanation": "Đoạn 2 nêu kết quả: nhân viên làm ở nhà hai ngày/tuần ngủ thêm khoảng 40 phút mỗi đêm."
+      },
+      {
+        "id": "u01-rw-q4",
+        "question": "Which problem with working from home is mentioned?",
+        "answer": "Home can be more distracting than the office.",
+        "distractors": [
+          "The internet is too slow.",
+          "Workers spend more money on food.",
+          "Managers have to work longer hours."
+        ],
+        "explanation": "Đoạn 3: 'home is far more distracting than the office'."
+      },
+      {
+        "id": "u01-rw-q5",
+        "question": "What is the writer's opinion?",
+        "answer": "A balance between home and office is best.",
+        "distractors": [
+          "Everyone should return to the office.",
+          "The nine-to-five will disappear completely.",
+          "Working from home is always more productive."
+        ],
+        "explanation": "Đoạn 4: 'In my view, the best solution is a balance.'"
+      }
+    ]
+  },
+  "writing": {
+    "format": "article",
+    "prompt": "Viết một bài báo ngắn bằng tiếng Anh cho bản tin công ty với tiêu đề \"How my working day has changed\". So sánh thói quen làm việc trước đây và hiện tại của bạn, đưa ra ít nhất một ví dụ cụ thể và kết thúc bằng quan điểm của bạn.",
+    "requirements": [
+      "Có tiêu đề và câu mở bài thu hút.",
+      "Mỗi đoạn thân bài có câu chủ đề.",
+      "Có ít nhất một ví dụ (For example / For instance).",
+      "Dùng 'used to' và so sánh có mức độ.",
+      "Có câu kết nêu quan điểm."
+    ],
+    "wordCount": {
+      "min": 150,
+      "max": 200
+    },
+    "modelAnswer": "How my working day has changed\n\nMy working day looks very different from five years ago. Back then, I used to arrive at the office at eight and stay until six, even when I had nothing important to do.\n\nThe biggest change is flexibility. Now I can start between eight and ten, so I avoid rush hour. For example, last week I left home at nine thirty and my commute took only twenty minutes instead of an hour. I also work from home on Fridays, which is much quieter than our open-plan office.\n\nHowever, there are some challenges. At home it is a bit harder to separate work from family time, and I sometimes miss my colleagues. To solve this, I have a clear routine: I close my laptop at five and go for a walk to wind down.\n\nIn my view, flexible work makes people far more productive, as long as they set clear limits. I hope our company keeps this system for many years.",
+    "rubric": [
+      {
+        "id": "u01-rw-wr-r1",
+        "criterion": "Có tiêu đề và câu mở bài giới thiệu chủ đề.",
+        "aiCheck": "The text has a title and an opening sentence that clearly introduces the topic of how the writer's working day has changed."
+      },
+      {
+        "id": "u01-rw-wr-r2",
+        "criterion": "Các đoạn thân bài có câu chủ đề rõ ràng.",
+        "aiCheck": "Each body paragraph starts with (or clearly contains) a topic sentence stating the main idea of that paragraph."
+      },
+      {
+        "id": "u01-rw-wr-r3",
+        "criterion": "Có ít nhất một ví dụ cụ thể được báo hiệu (For example / For instance…).",
+        "aiCheck": "The writer gives at least one concrete example, ideally signalled by 'For example', 'For instance' or similar."
+      },
+      {
+        "id": "u01-rw-wr-r4",
+        "criterion": "Dùng đúng 'used to' cho thói quen trong quá khứ.",
+        "aiCheck": "The writer uses 'used to' / 'didn't use to' + base verb correctly at least once.",
+        "grammarId": "u01-g02"
+      },
+      {
+        "id": "u01-rw-wr-r5",
+        "criterion": "Dùng so sánh có từ chỉ mức độ.",
+        "aiCheck": "The writer uses at least one comparative with a modifier (much, far, a lot, a bit, slightly).",
+        "grammarId": "u01-g03"
+      },
+      {
+        "id": "u01-rw-wr-r6",
+        "criterion": "Có câu kết nêu quan điểm cá nhân.",
+        "aiCheck": "The final paragraph gives the writer's personal opinion or conclusion (e.g. 'In my view…')."
+      },
+      {
+        "id": "u01-rw-wr-r7",
+        "criterion": "Độ dài 150–200 từ.",
+        "aiCheck": "The text (excluding the title) is between 150 and 200 words. Count the words; allow a tolerance of ±10 words."
+      }
+    ]
+  }
+}

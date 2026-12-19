@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "u02",
+  "courseId": "en-vi-b1-work-life",
+  "number": 2,
+  "title": "Meetings & Workplace Communication",
+  "titleTranslation": "Họp hành & giao tiếp nơi công sở",
+  "description": "Đưa ra yêu cầu lịch sự, cập nhật tiến độ công việc và nói về kết quả có thể xảy ra trong các tình huống công sở.",
+  "learningGoals": [
+    "Đưa ra yêu cầu lịch sự với Could you…? / Would you mind + V-ing?",
+    "Cập nhật tiến độ bằng thì hiện tại hoàn thành với just / already / yet.",
+    "Nói về hệ quả có thể xảy ra bằng câu điều kiện loại 1.",
+    "Viết email công việc ngắn có cấu trúc rõ ràng."
+  ],
+  "status": "ready",
+  "files": {
+    "vocabulary": "vocabulary.json",
+    "grammar": "grammar.json",
+    "exercises": "exercises.json",
+    "listeningSpeaking": "listening-speaking.json",
+    "readingWriting": "reading-writing.json"
+  }
+}

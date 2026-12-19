@@ -1,0 +1,206 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://vocab-burglary.github.io/schemas/course.schema.json",
+  "title": "Course",
+  "description": "public/data/courses/<courseId>/course.json",
+  "type": "object",
+  "properties": {
+    "schemaVersion": {
+      "$ref": "common.schema.json#/$defs/schemaVersion"
+    },
+    "id": {
+      "$ref": "common.schema.json#/$defs/id"
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^\\d+\\.\\d+\\.\\d+$"
+    },
+    "status": {
+      "enum": [
+        "draft",
+        "preview",
+        "published"
+      ]
+    },
+    "title": {
+      "type": "string"
+    },
+    "subtitle": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "description": {
+      "type": "string"
+    },
+    "targetLanguage": {
+      "$ref": "common.schema.json#/$defs/language"
+    },
+    "learnerLanguage": {
+      "$ref": "common.schema.json#/$defs/language"
+    },
+    "level": {
+      "$ref": "common.schema.json#/$defs/level"
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "$ref": "common.schema.json#/$defs/id"
+      }
+    },
+    "coverImage": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "estimatedMinutesPerSession": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "authors": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "github": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "additionalProperties": false,
+        "required": [
+          "name",
+          "github"
+        ]
+      },
+      "minItems": 1
+    },
+    "license": {
+      "type": "string"
+    },
+    "schedule": {
+      "type": "object",
+      "properties": {
+        "lessonsPerUnit": {
+          "const": 4
+        },
+        "availableAfter": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "minItems": 3,
+          "maxItems": 3
+        },
+        "dueWithin": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "minItems": 3,
+          "maxItems": 3
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "lessonsPerUnit",
+        "availableAfter",
+        "dueWithin"
+      ]
+    },
+    "units": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^u\\d{2,}$"
+          },
+          "number": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "title": {
+            "type": "string"
+          },
+          "titleTranslation": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "status": {
+            "enum": [
+              "ready",
+              "draft",
+              "planned"
+            ]
+          },
+          "path": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "number",
+          "title",
+          "titleTranslation",
+          "status",
+          "path"
+        ]
+      },
+      "minItems": 1
+    },
+    "sessionOrderPresets": {
+      "type": "array",
+      "items": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "pattern": "^(1st|2nd|3rd|4th)_Unit\\d{2,}$"
+        }
+      },
+      "description": "Valid pre-computed orders used when live generation times out."
+    },
+    "createdAt": {
+      "$ref": "common.schema.json#/$defs/date"
+    },
+    "updatedAt": {
+      "$ref": "common.schema.json#/$defs/date"
+    }
+  },
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "id",
+    "version",
+    "status",
+    "title",
+    "description",
+    "targetLanguage",
+    "learnerLanguage",
+    "level",
+    "tags",
+    "authors",
+    "license",
+    "schedule",
+    "units",
+    "sessionOrderPresets",
+    "createdAt",
+    "updatedAt"
+  ]
+}

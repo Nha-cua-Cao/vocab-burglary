@@ -1,0 +1,69 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://vocab-burglary.github.io/schemas/app-config.schema.json",
+  "title": "App configuration",
+  "description": "public/data/app-config.json — global runtime settings.",
+  "type": "object",
+  "properties": {
+    "schemaVersion": { "$ref": "common.schema.json#/$defs/schemaVersion" },
+    "appName": { "type": "string" },
+    "defaultLocale": { "type": "string" },
+    "supportedLocales": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": { "code": { "type": "string" }, "name": { "type": "string" } },
+        "additionalProperties": false,
+        "required": ["code", "name"]
+      },
+      "minItems": 1
+    },
+    "catalogPath": { "type": "string" },
+    "learning": {
+      "type": "object",
+      "properties": {
+        "maxAttemptsPerSession": { "type": "integer", "minimum": 1 },
+        "goodResultRatio": { "type": "number", "minimum": 0, "maximum": 1 },
+        "objectiveGoodIfWrongLessThan": { "type": "integer", "minimum": 0 },
+        "exerciseItemsPerType": { "type": "integer", "minimum": 1 },
+        "listeningMaxPlays": { "type": "integer", "minimum": 1 },
+        "sessionOrderTimeBudgetMs": { "type": "integer", "minimum": 100 }
+      },
+      "additionalProperties": false,
+      "required": ["maxAttemptsPerSession", "goodResultRatio", "objectiveGoodIfWrongLessThan", "exerciseItemsPerType", "listeningMaxPlays", "sessionOrderTimeBudgetMs"]
+    },
+    "mascot": {
+      "type": "object",
+      "properties": {
+        "maxCharsPerPage": { "type": "integer", "minimum": 40 },
+        "minLastPageChars": { "type": "integer", "minimum": 0 }
+      },
+      "additionalProperties": false,
+      "required": ["maxCharsPerPage", "minLastPageChars"]
+    },
+    "gemini": {
+      "type": "object",
+      "properties": {
+        "endpoint": { "type": "string" },
+        "models": { "type": "array", "items": { "type": "string" }, "minItems": 1 },
+        "temperature": { "type": "number" },
+        "timeoutMs": { "type": "integer" },
+        "apiKeyGuideUrl": { "type": "string", "format": "uri" },
+        "apiKeyCreateUrl": { "type": "string", "format": "uri" }
+      },
+      "additionalProperties": false,
+      "required": ["endpoint", "models", "temperature", "timeoutMs", "apiKeyGuideUrl", "apiKeyCreateUrl"]
+    },
+    "speech": {
+      "type": "object",
+      "properties": {
+        "recommendedBrowser": { "type": "string" },
+        "maxRecordingSeconds": { "type": "integer", "minimum": 10 }
+      },
+      "additionalProperties": false,
+      "required": ["recommendedBrowser", "maxRecordingSeconds"]
+    }
+  },
+  "additionalProperties": false,
+  "required": ["schemaVersion", "appName", "defaultLocale", "supportedLocales", "catalogPath", "learning", "mascot", "gemini", "speech"]
+}

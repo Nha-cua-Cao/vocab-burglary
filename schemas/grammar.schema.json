@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://vocab-burglary.github.io/schemas/grammar.schema.json",
+  "title": "Grammar",
+  "description": "units/<unitId>/grammar.json — 3–5 grammar points.",
+  "type": "object",
+  "properties": {
+    "schemaVersion": { "$ref": "common.schema.json#/$defs/schemaVersion" },
+    "unitId": { "type": "string" },
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": { "$ref": "common.schema.json#/$defs/id" },
+          "title": { "type": "string" },
+          "titleTranslation": { "type": "string" },
+          "pattern": { "type": "string" },
+          "summary": { "$ref": "common.schema.json#/$defs/richText" },
+          "explanation": { "$ref": "common.schema.json#/$defs/richText" },
+          "examples": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": { "text": { "type": "string" }, "translation": { "type": "string" } },
+              "additionalProperties": false,
+              "required": ["text", "translation"]
+            }
+          },
+          "commonMistakes": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": { "wrong": { "type": "string" }, "right": { "type": "string" }, "note": { "type": "string" } },
+              "additionalProperties": false,
+              "required": ["wrong", "right", "note"]
+            }
+          }
+        },
+        "additionalProperties": false,
+        "required": ["id", "title", "pattern", "summary", "explanation", "examples"]
+      },
+      "minItems": 3,
+      "maxItems": 5
+    }
+  },
+  "additionalProperties": false,
+  "required": ["schemaVersion", "unitId", "items"]
+}

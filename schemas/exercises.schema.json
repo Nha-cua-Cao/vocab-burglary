@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://vocab-burglary.github.io/schemas/exercises.schema.json",
+  "title": "Exercise pool",
+  "description": "units/<unitId>/exercises.json — derived from non-flashcard vocabulary examples (the Course Builder generates it).",
+  "type": "object",
+  "properties": {
+    "schemaVersion": { "$ref": "common.schema.json#/$defs/schemaVersion" },
+    "unitId": { "type": "string" },
+    "itemsPerType": { "type": "integer", "minimum": 1 },
+    "typeOrder": {
+      "type": "array",
+      "items": { "enum": ["translate-to-learner", "fill-vocab", "fill-grammar", "translate-to-target"] },
+      "minItems": 4,
+      "maxItems": 4,
+      "uniqueItems": true
+    },
+    "typeInstructions": {
+      "type": "object",
+      "properties": {
+        "translate-to-learner": { "type": "string" },
+        "fill-vocab": { "type": "string" },
+        "fill-grammar": { "type": "string" },
+        "translate-to-target": { "type": "string" }
+      },
+      "additionalProperties": false,
+      "required": ["translate-to-learner", "fill-vocab", "fill-grammar", "translate-to-target"]
+    },
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": { "$ref": "common.schema.json#/$defs/id" },
+          "type": { "enum": ["translate-to-learner", "fill-vocab", "fill-grammar", "translate-to-target"] },
+          "exampleId": { "$ref": "common.schema.json#/$defs/id" },
+          "vocabId": { "$ref": "common.schema.json#/$defs/id" },
+          "grammarId": { "$ref": "common.schema.json#/$defs/id" },
+          "prompt": { "$ref": "common.schema.json#/$defs/plainText" },
+          "answer": { "$ref": "common.schema.json#/$defs/plainText" },
+          "acceptedAnswers": { "type": "array", "items": { "type": "string" } },
+          "hint": { "type": ["string", "null"] }
+        },
+        "additionalProperties": false,
+        "required": ["id", "type", "exampleId", "vocabId", "grammarId", "prompt", "answer", "acceptedAnswers", "hint"]
+      }
+    }
+  },
+  "additionalProperties": false,
+  "required": ["schemaVersion", "unitId", "itemsPerType", "typeOrder", "typeInstructions", "items"]
+}

@@ -1,0 +1,615 @@
+{
+  "schemaVersion": 1,
+  "unitId": "u02",
+  "items": [
+    {
+      "id": "u02-v01",
+      "term": "agenda",
+      "partOfSpeech": "noun",
+      "ipa": "/əˈdʒendə/",
+      "meaning": "chương trình (cuộc họp), danh sách nội dung họp",
+      "relatedForms": [
+        "agendas"
+      ],
+      "examples": [
+        {
+          "id": "u02-v01-e1",
+          "text": "[[g|Could you send|send]] me the [[w|agenda|agenda]] before the meeting?",
+          "translation": "Bạn có thể gửi tôi chương trình họp trước buổi họp không?",
+          "grammarId": "u02-g01",
+          "role": "flashcard"
+        },
+        {
+          "id": "u02-v01-e2",
+          "text": "I [[g|have already added|already / add]] your topic to the [[w|agenda|agenda]].",
+          "translation": "Tôi đã thêm chủ đề của bạn vào chương trình họp rồi.",
+          "grammarId": "u02-g02",
+          "role": "exercise"
+        },
+        {
+          "id": "u02-v01-e3",
+          "text": "If the [[w|agenda|agenda]] is too long, we [[g|will run|run]] out of time.",
+          "translation": "Nếu chương trình họp quá dài, chúng ta sẽ hết thời gian.",
+          "grammarId": "u02-g03",
+          "role": "exercise"
+        },
+        {
+          "id": "u02-v01-e4",
+          "text": "[[g|Would you mind printing|mind / print]] the [[w|agenda|agenda]] for everyone?",
+          "translation": "Bạn có phiền in chương trình họp cho mọi người không?",
+          "grammarId": "u02-g01",
+          "role": "exercise"
+        }
+      ]
+    },
+    {
+      "id": "u02-v02",
+      "term": "postpone",
+      "partOfSpeech": "verb",
+      "ipa": "/pəˈspəʊn/",
+      "meaning": "hoãn lại, dời lại",
+      "relatedForms": [
+        "postponed",
+        "postponement"
+      ],
+      "examples": [
+        {
+          "id": "u02-v02-e1",
+          "text": "The manager [[g|has just called|just / call]] to [[w|postpone|postpone]] the meeting.",
+          "translation": "Quản lý vừa gọi điện để hoãn cuộc họp.",
+          "grammarId": "u02-g02",
+          "role": "flashcard"
+        },
+        {
+          "id": "u02-v02-e2",
+          "text": "If the designer is sick, we [[g|will have|have]] to [[w|postpone|postpone]] the launch.",
+          "translation": "Nếu nhà thiết kế bị ốm, chúng ta sẽ phải hoãn buổi ra mắt.",
+          "grammarId": "u02-g03",
+          "role": "exercise"
+        },
+        {
+          "id": "u02-v02-e3",
+          "text": "[[g|Would you mind asking|mind / ask]] them to [[w|postpone|postpone]] the call until Monday?",
+          "translation": "Bạn có phiền nhờ họ dời cuộc gọi sang thứ Hai không?",
+          "grammarId": "u02-g01",
+          "role": "exercise"
+        },
+        {
+          "id": "u02-v02-e4",
+          "text": "They [[g|haven't decided|not / decide]] yet whether to [[w|postpone|postpone]] the event.",
+          "translation": "Họ vẫn chưa quyết định có hoãn sự kiện hay không.",
+          "grammarId": "u02-g02",
+          "role": "exercise"
+        }
+      ]
+    },
+    {
+      "id": "u02-v03",
+      "term": "deadline",
+      "partOfSpeech": "noun",
+      "ipa": "/ˈdedlaɪn/",
+      "meaning": "hạn chót",
+      "relatedForms": [
+        "deadlines"
+      ],
+      "examples": [
+        {
+          "id": "u02-v03-e1",
+          "text": "If we work together, we [[g|will meet|meet]] the [[w|deadline|deadline]].",
+          "translation": "Nếu chúng ta làm cùng nhau, chúng ta sẽ kịp hạn chót.",
+          "grammarId": "u02-g03",
+          "role": "flashcard"
+        },
+        {
+          "id": "u02-v03-e2",
+          "text": "I [[g|have already finished|already / finish]] the report, two days before the [[w|deadline|deadline]].",
+          "translation": "Tôi đã hoàn thành báo cáo rồi, trước hạn chót hai ngày.",
+          "grammarId": "u02-g02",
+          "role": "exercise"
+        },
+        {
+          "id": "u02-v03-e3",
+          "text": "[[g|Could you remind|remind]] me about the [[w|deadline|deadline]] next week?",
+          "translation": "Tuần sau bạn có thể nhắc tôi về hạn chót không?",
+          "grammarId": "u02-g01",
+          "role": "exercise"
+        },
+        {
+          "id": "u02-v03-e4",
+          "text": "The [[w|deadline|deadline]] [[g|has just changed|just / change]], so we have more time.",
+          "translation": "Hạn chót vừa thay đổi nên chúng ta có thêm thời gian.",
+          "grammarId": "u02-g02",
+          "role": "exercise"
+        }
+      ]
+    },
+    {
+      "id": "u02-v04",
+      "term": "colleague",
+      "partOfSpeech": "noun",
+      "ipa": "/ˈkɒliːɡ/",
+      "meaning": "đồng nghiệp",
+      "relatedForms": [
+        "colleagues"
+      ],
+      "examples": [
+        {
+          "id": "u02-v04-e1",
+          "text": "My [[w|colleague|colleague]] [[g|has just joined|just / join]] the marketing team.",
+          "translation": "Đồng nghiệp của tôi vừa chuyển sang nhóm marketing.",
+          "grammarId": "u02-g02",
+          "role": "flashcard"
+        },
+        {
+          "id": "u02-v04-e2",
+          "text": "[[g|Would you mind helping|mind / help]] my new [[w|colleague|colleague]] with the software?",
+          "translation": "Bạn có phiền giúp đồng nghiệp mới của tôi làm quen với phần mềm không?",
+          "grammarId": "u02-g01",
+          "role": "exercise"
+        },
+        {
+          "id": "u02-v04-e3",
+          "text": "If you ask a [[w|colleague|colleague]] for help, you [[g|will finish|finish]] faster.",
+          "translation": "Nếu bạn nhờ đồng nghiệp giúp, bạn sẽ làm xong nhanh hơn.",
+          "grammarId": "u02-g03",
+          "role": "exercise"
+        },
+        {
+          "id": "u02-v04-e4",
+          "text": "I [[g|haven't met|not / meet]] all my [[w|colleagues|colleague]] yet.",
+          "translation": "Tôi vẫn chưa gặp hết các đồng nghiệp của mình.",
+          "grammarId": "u02-g02",
+          "role": "exercise"
+        }
+      ]
+    },
+    {
+      "id": "u02-v05",
+      "term": "feedback",
+      "partOfSpeech": "noun",
+      "ipa": "/ˈfiːdbæk/",
+      "meaning": "phản hồi, góp ý",
+      "relatedForms": [],
+      "examples": [
+        {
+          "id": "u02-v05-e1",
+          "text": "[[g|Could you give|give]] me some [[w|feedback|feedback]] on my presentation?",
+          "translation": "Bạn có thể góp ý cho bài thuyết trình của tôi không?",
+          "grammarId": "u02-g01",
+          "role": "flashcard"
+        },
+        {
+          "id": "u02-v05-e2",
+          "text": "The client [[g|has already sent|already / send]] their [[w|feedback|feedback]].",
+          "translation": "Khách hàng đã gửi phản hồi của họ rồi.",
+          "grammarId": "u02-g02",
+          "role": "exercise"
+        },
+        {
+          "id": "u02-v05-e3",
+          "text": "If we get [[w|feedback|feedback]] early, we [[g|will fix|fix]] problems faster.",
+          "translation": "Nếu nhận được phản hồi sớm, chúng ta sẽ sửa lỗi nhanh hơn.",
+          "grammarId": "u02-g03",
+          "role": "exercise"
+        },
+        {
+          "id": "u02-v05-e4",
+          "text": "[[g|Would you mind sharing|mind / share]] your [[w|feedback|feedback]] by Friday?",
+          "translation": "Bạn có phiền gửi góp ý trước thứ Sáu không?",
+          "grammarId": "u02-g01",
+          "role": "exercise"
+        }
+      ]
+    },
+    {
+      "id": "u02-v06",
+      "term": "clarify",
+      "partOfSpeech": "verb",
+      "ipa": "/ˈklærəfaɪ/",
+      "meaning": "làm rõ",
+      "relatedForms": [
+        "clarified",
+        "clarification"
+      ],
+      "examples": [
+        {
+          "id": "u02-v06-e1",
+          "text": "[[g|Could you explain|explain]] this point again? I need to [[w|clarify|clarify]] it for my team.",
+          "translation": "Bạn có thể giải thích lại điểm này không? Tôi cần làm rõ nó cho nhóm của tôi.",
+          "grammarId": "u02-g01",
+          "role": "flashcard"
+        },
+        {
+          "id": "u02-v06-e2",
+          "text": "I [[g|have just emailed|just / email]] the client to [[w|clarify|clarify]] the details.",
+          "translation": "Tôi vừa gửi email cho khách hàng để làm rõ các chi tiết.",
+          "grammarId": "u02-g02",
+          "role": "exercise"
+        },
+        {
+          "id": "u02-v06-e3",
+          "text": "If you [[w|clarify|clarify]] the goals, the team [[g|will work|work]] more efficiently.",
+          "translation": "Nếu bạn làm rõ mục tiêu, nhóm sẽ làm việc hiệu quả hơn.",
+          "grammarId": "u02-g03",
+          "role": "exercise"
+        },
+        {
+          "id": "u02-v06-e4",
+          "text": "[[g|Would you mind repeating|mind / repeat]] the question? I want to [[w|clarify|clarify]] one thing.",
+          "translation": "Bạn có phiền nhắc lại câu hỏi không? Tôi muốn làm rõ một điều.",
+          "grammarId": "u02-g01",
+          "role": "exercise"
+        }
+      ]
+    },
+    {
+      "id": "u02-v07",
+      "term": "attend",
+      "partOfSpeech": "verb",
+      "ipa": "/əˈtend/",
+      "meaning": "tham dự",
+      "relatedForms": [
+        "attended",
+        "attendance",
+        "attendee"
+      ],
+      "examples": [
+        {
+          "id": "u02-v07-e1",
+          "text": "Twenty people [[g|have already signed|already / sign]] up to [[w|attend|attend]] the workshop.",
+          "translation": "Đã có hai mươi người đăng ký tham dự hội thảo.",
+          "grammarId": "u02-g02",
+          "role": "flashcard"
+        },
+        {
+          "id": "u02-v07-e2",
+          "text": "If you can't [[w|attend|attend]], we [[g|will send|send]] you the recording.",
+          "translation": "Nếu bạn không thể tham dự, chúng tôi sẽ gửi bạn bản ghi hình.",
+          "grammarId": "u02-g03",
+          "role": "exercise"
+        },
+        {
+          "id": "u02-v07-e3",
+          "text": "[[g|Could you let|let]] me know if you will [[w|attend|attend]] the dinner?",
+          "translation": "Bạn có thể cho tôi biết bạn có tham dự bữa tối không?",
+          "grammarId": "u02-g01",
+          "role": "exercise"
+        },
+        {
+          "id": "u02-v07-e4",
+          "text": "She [[g|hasn't replied|not / reply]] yet, so I don't know if she will [[w|attend|attend]].",
+          "translation": "Cô ấy vẫn chưa trả lời nên tôi không biết cô ấy có tham dự không.",
+          "grammarId": "u02-g02",
+          "role": "exercise"
+        }
+      ]
+    },
+    {
+      "id": "u02-v08",
+      "term": "propose",
+      "partOfSpeech": "verb",
+      "ipa": "/prəˈpəʊz/",
+      "meaning": "đề xuất",
+      "relatedForms": [
+        "proposed",
+        "proposal"
+      ],
+      "examples": [
+        {
+          "id": "u02-v08-e1",
+          "text": "I [[w|propose|propose]] a short break; if we continue now, everyone [[g|will get|get]] tired.",
+          "translation": "Tôi đề xuất nghỉ giải lao một chút; nếu tiếp tục bây giờ, mọi người sẽ mệt.",
+          "grammarId": "u02-g03",
+          "role": "flashcard"
+        },
+        {
+          "id": "u02-v08-e2",
+          "text": "Anna [[g|has already shared|already / share]] the plan she wants to [[w|propose|propose]].",
+          "translation": "Anna đã chia sẻ kế hoạch mà cô ấy muốn đề xuất rồi.",
+          "grammarId": "u02-g02",
+          "role": "exercise"
+        },
+        {
+          "id": "u02-v08-e3",
+          "text": "[[g|Would you mind explaining|mind / explain]] the idea you [[w|proposed|propose]] yesterday?",
+          "translation": "Bạn có phiền giải thích ý tưởng bạn đề xuất hôm qua không?",
+          "grammarId": "u02-g01",
+          "role": "exercise"
+        },
+        {
+          "id": "u02-v08-e4",
+          "text": "If the client agrees, we [[g|will start|start]] the plan that you [[w|proposed|propose]].",
+          "translation": "Nếu khách hàng đồng ý, chúng ta sẽ bắt đầu kế hoạch mà bạn đã đề xuất.",
+          "grammarId": "u02-g03",
+          "role": "exercise"
+        }
+      ]
+    },
+    {
+      "id": "u02-v09",
+      "term": "approve",
+      "partOfSpeech": "verb",
+      "ipa": "/əˈpruːv/",
+      "meaning": "phê duyệt, chấp thuận",
+      "relatedForms": [
+        "approved",
+        "approval"
+      ],
+      "examples": [
+        {
+          "id": "u02-v09-e1",
+          "text": "Good news: the director [[g|has finally signed|finally / sign]] the form, so the plan is [[w|approved|approve]].",
+          "translation": "Tin vui: giám đốc cuối cùng đã ký đơn, vậy là kế hoạch đã được phê duyệt.",
+          "grammarId": "u02-g02",
+          "role": "flashcard"
+        },
+        {
+          "id": "u02-v09-e2",
+          "text": "If the board [[w|approves|approve]] the budget, we [[g|will hire|hire]] two new developers.",
+          "translation": "Nếu hội đồng phê duyệt ngân sách, chúng ta sẽ tuyển thêm hai lập trình viên.",
+          "grammarId": "u02-g03",
+          "role": "exercise"
+        },
+        {
+          "id": "u02-v09-e3",
+          "text": "[[g|Could you ask|ask]] your manager to [[w|approve|approve]] my leave request?",
+          "translation": "Bạn có thể nhờ quản lý của bạn duyệt đơn xin nghỉ của tôi không?",
+          "grammarId": "u02-g01",
+          "role": "exercise"
+        },
+        {
+          "id": "u02-v09-e4",
+          "text": "We [[g|haven't received|not / receive]] an answer yet, so the design isn't [[w|approved|approve]].",
+          "translation": "Chúng tôi vẫn chưa nhận được câu trả lời nên thiết kế chưa được duyệt.",
+          "grammarId": "u02-g02",
+          "role": "exercise"
+        }
+      ]
+    },
+    {
+      "id": "u02-v10",
+      "term": "budget",
+      "partOfSpeech": "noun",
+      "ipa": "/ˈbʌdʒɪt/",
+      "meaning": "ngân sách",
+      "relatedForms": [
+        "budgets"
+      ],
+      "examples": [
+        {
+          "id": "u02-v10-e1",
+          "text": "If we go over [[w|budget|budget]], the director [[g|will be|be]] unhappy.",
+          "translation": "Nếu chúng ta vượt ngân sách, giám đốc sẽ không vui.",
+          "grammarId": "u02-g03",
+          "role": "flashcard"
+        },
+        {
+          "id": "u02-v10-e2",
+          "text": "We [[g|have already spent|already / spend]] half of the [[w|budget|budget]].",
+          "translation": "Chúng ta đã tiêu một nửa ngân sách rồi.",
+          "grammarId": "u02-g02",
+          "role": "exercise"
+        },
+        {
+          "id": "u02-v10-e3",
+          "text": "[[g|Could you check|check]] the [[w|budget|budget]] before we order the new laptops?",
+          "translation": "Bạn có thể kiểm tra ngân sách trước khi chúng ta đặt mua máy tính mới không?",
+          "grammarId": "u02-g01",
+          "role": "exercise"
+        },
+        {
+          "id": "u02-v10-e4",
+          "text": "[[g|Would you mind updating|mind / update]] the [[w|budget|budget]] sheet today?",
+          "translation": "Bạn có phiền cập nhật bảng ngân sách hôm nay không?",
+          "grammarId": "u02-g01",
+          "role": "exercise"
+        }
+      ]
+    },
+    {
+      "id": "u02-v11",
+      "term": "confirm",
+      "partOfSpeech": "verb",
+      "ipa": "/kənˈfɜːm/",
+      "meaning": "xác nhận",
+      "relatedForms": [
+        "confirmed",
+        "confirmation"
+      ],
+      "examples": [
+        {
+          "id": "u02-v11-e1",
+          "text": "[[g|Could you call|call]] the hotel to [[w|confirm|confirm]] our booking?",
+          "translation": "Bạn có thể gọi cho khách sạn để xác nhận đặt phòng của chúng ta không?",
+          "grammarId": "u02-g01",
+          "role": "flashcard"
+        },
+        {
+          "id": "u02-v11-e2",
+          "text": "The client [[g|has just sent|just / send]] an email to [[w|confirm|confirm]] the date.",
+          "translation": "Khách hàng vừa gửi email để xác nhận ngày.",
+          "grammarId": "u02-g02",
+          "role": "exercise"
+        },
+        {
+          "id": "u02-v11-e3",
+          "text": "If you [[w|confirm|confirm]] the order today, we [[g|will deliver|deliver]] it on Monday.",
+          "translation": "Nếu bạn xác nhận đơn hàng hôm nay, chúng tôi sẽ giao vào thứ Hai.",
+          "grammarId": "u02-g03",
+          "role": "exercise"
+        },
+        {
+          "id": "u02-v11-e4",
+          "text": "I [[g|haven't heard|not / hear]] back yet, so I can't [[w|confirm|confirm]] the time.",
+          "translation": "Tôi vẫn chưa nhận được hồi âm nên chưa thể xác nhận giờ.",
+          "grammarId": "u02-g02",
+          "role": "exercise"
+        }
+      ]
+    },
+    {
+      "id": "u02-v12",
+      "term": "delay",
+      "partOfSpeech": "noun / verb",
+      "ipa": "/dɪˈleɪ/",
+      "meaning": "sự chậm trễ; làm chậm, trì hoãn",
+      "relatedForms": [
+        "delayed",
+        "delays"
+      ],
+      "examples": [
+        {
+          "id": "u02-v12-e1",
+          "text": "There [[g|has been|be]] a short [[w|delay|delay]] because of the storm.",
+          "translation": "Đã có một chút chậm trễ do cơn bão.",
+          "grammarId": "u02-g02",
+          "role": "flashcard"
+        },
+        {
+          "id": "u02-v12-e2",
+          "text": "If the supplier [[w|delays|delay]] the delivery, we [[g|will lose|lose]] the customer.",
+          "translation": "Nếu nhà cung cấp giao hàng chậm, chúng ta sẽ mất khách hàng.",
+          "grammarId": "u02-g03",
+          "role": "exercise"
+        },
+        {
+          "id": "u02-v12-e3",
+          "text": "[[g|Would you mind telling|mind / tell]] the team about the [[w|delay|delay]]?",
+          "translation": "Bạn có phiền báo cho nhóm về sự chậm trễ không?",
+          "grammarId": "u02-g01",
+          "role": "exercise"
+        },
+        {
+          "id": "u02-v12-e4",
+          "text": "The flight [[g|has already been|already / be]] [[w|delayed|delay]] twice.",
+          "translation": "Chuyến bay đã bị hoãn hai lần rồi.",
+          "grammarId": "u02-g02",
+          "role": "exercise"
+        }
+      ]
+    },
+    {
+      "id": "u02-v13",
+      "term": "follow up",
+      "partOfSpeech": "phrasal verb",
+      "ipa": "/ˈfɒləʊ ʌp/",
+      "meaning": "liên hệ lại, theo dõi tiếp (một việc)",
+      "relatedForms": [
+        "follow-up",
+        "followed up"
+      ],
+      "examples": [
+        {
+          "id": "u02-v13-e1",
+          "text": "I'll [[w|follow up|follow up]] with the client tomorrow if she [[g|doesn't reply|not / reply]] today.",
+          "translation": "Tôi sẽ liên hệ lại với khách hàng vào ngày mai nếu hôm nay cô ấy không trả lời.",
+          "grammarId": "u02-g03",
+          "role": "flashcard"
+        },
+        {
+          "id": "u02-v13-e2",
+          "text": "[[g|Could you send|send]] me a short note so I can [[w|follow up|follow up]] on the issue?",
+          "translation": "Bạn có thể gửi tôi một ghi chú ngắn để tôi theo dõi tiếp vấn đề không?",
+          "grammarId": "u02-g01",
+          "role": "exercise"
+        },
+        {
+          "id": "u02-v13-e3",
+          "text": "I [[g|have just written|just / write]] a [[w|follow-up|follow up]] email to the supplier.",
+          "translation": "Tôi vừa viết một email nhắc lại gửi nhà cung cấp.",
+          "grammarId": "u02-g02",
+          "role": "exercise"
+        },
+        {
+          "id": "u02-v13-e4",
+          "text": "If nobody [[w|follows up|follow up]], the problem [[g|will get|get]] worse.",
+          "translation": "Nếu không ai theo dõi tiếp, vấn đề sẽ trở nên tệ hơn.",
+          "grammarId": "u02-g03",
+          "role": "exercise"
+        }
+      ]
+    },
+    {
+      "id": "u02-v14",
+      "term": "in charge of",
+      "partOfSpeech": "phrase",
+      "ipa": "/ɪn tʃɑːdʒ əv/",
+      "meaning": "phụ trách, chịu trách nhiệm",
+      "relatedForms": [
+        "be in charge of",
+        "take charge of"
+      ],
+      "examples": [
+        {
+          "id": "u02-v14-e1",
+          "text": "Mai is [[w|in charge of|in charge of]] the event, so [[g|could you ask|ask]] her about the tickets?",
+          "translation": "Mai phụ trách sự kiện, vậy bạn có thể hỏi cô ấy về vé không?",
+          "grammarId": "u02-g01",
+          "role": "flashcard"
+        },
+        {
+          "id": "u02-v14-e2",
+          "text": "He [[g|has just become|just / become]] the person [[w|in charge of|in charge of]] sales.",
+          "translation": "Anh ấy vừa trở thành người phụ trách mảng bán hàng.",
+          "grammarId": "u02-g02",
+          "role": "exercise"
+        },
+        {
+          "id": "u02-v14-e3",
+          "text": "If you are [[w|in charge of|in charge of]] the project, you [[g|will need|need]] to report every week.",
+          "translation": "Nếu bạn phụ trách dự án, bạn sẽ cần báo cáo hằng tuần.",
+          "grammarId": "u02-g03",
+          "role": "exercise"
+        },
+        {
+          "id": "u02-v14-e4",
+          "text": "[[g|Would you mind being|mind / be]] [[w|in charge of|in charge of]] the meeting notes today?",
+          "translation": "Hôm nay bạn có phiền phụ trách ghi biên bản cuộc họp không?",
+          "grammarId": "u02-g01",
+          "role": "exercise"
+        }
+      ]
+    },
+    {
+      "id": "u02-v15",
+      "term": "remind",
+      "partOfSpeech": "verb",
+      "ipa": "/rɪˈmaɪnd/",
+      "meaning": "nhắc nhở",
+      "relatedForms": [
+        "reminded",
+        "reminder"
+      ],
+      "examples": [
+        {
+          "id": "u02-v15-e1",
+          "text": "[[g|Would you mind sending|mind / send]] a message to [[w|remind|remind]] everyone about the meeting?",
+          "translation": "Bạn có phiền gửi tin nhắn nhắc mọi người về cuộc họp không?",
+          "grammarId": "u02-g01",
+          "role": "flashcard"
+        },
+        {
+          "id": "u02-v15-e2",
+          "text": "Don't worry, I [[g|have already set|already / set]] an alarm to [[w|remind|remind]] me.",
+          "translation": "Đừng lo, tôi đã đặt báo thức để tự nhắc mình rồi.",
+          "grammarId": "u02-g02",
+          "role": "exercise"
+        },
+        {
+          "id": "u02-v15-e3",
+          "text": "If you forget the password, the system [[g|will send|send]] an email to [[w|remind|remind]] you.",
+          "translation": "Nếu bạn quên mật khẩu, hệ thống sẽ gửi email để nhắc bạn.",
+          "grammarId": "u02-g03",
+          "role": "exercise"
+        },
+        {
+          "id": "u02-v15-e4",
+          "text": "Thanks for [[w|reminding|remind]] me — I [[g|haven't paid|not / pay]] the invoice yet.",
+          "translation": "Cảm ơn đã nhắc tôi — tôi vẫn chưa thanh toán hóa đơn.",
+          "grammarId": "u02-g02",
+          "role": "exercise"
+        }
+      ]
+    }
+  ]
+}

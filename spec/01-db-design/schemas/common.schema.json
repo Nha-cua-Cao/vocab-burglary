@@ -1,0 +1,225 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://vocab-burglary.github.io/schemas/common.schema.json",
+  "title": "Common definitions",
+  "description": "Shared building blocks referenced by every master-data schema.",
+  "$defs": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+      "description": "kebab-case identifier, unique within its scope"
+    },
+    "schemaVersion": {
+      "const": 1
+    },
+    "plainText": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Plain text without markup."
+    },
+    "markupText": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Text that may contain inline markup [[w|…]], [[g|…]], [[b|…]], [[a:id|…]] — see 02-markup-syntax.md."
+    },
+    "richText": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Learner-language explanation; supports a tiny Markdown subset (**bold**, *italic*, line breaks, '- ' lists)."
+    },
+    "cefr": {
+      "enum": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ]
+    },
+    "language": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "type": "string",
+          "pattern": "^[a-z]{2,3}$",
+          "description": "ISO 639-1/3 code"
+        },
+        "name": {
+          "type": "string",
+          "description": "Native display name, e.g. 'Tiếng Việt'"
+        },
+        "englishName": {
+          "type": "string",
+          "description": "English name used inside AI prompts, e.g. 'Vietnamese'"
+        },
+        "speechLocale": {
+          "type": "string",
+          "pattern": "^[a-z]{2,3}-[A-Z]{2}$",
+          "description": "BCP-47 locale for SpeechSynthesis / SpeechRecognition"
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "code",
+        "name",
+        "englishName",
+        "speechLocale"
+      ]
+    },
+    "level": {
+      "type": "object",
+      "properties": {
+        "from": {
+          "$ref": "common.schema.json#/$defs/cefr"
+        },
+        "to": {
+          "$ref": "common.schema.json#/$defs/cefr"
+        },
+        "framework": {
+          "const": "CEFR"
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "from",
+        "to",
+        "framework"
+      ]
+    },
+    "mcq": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "$ref": "common.schema.json#/$defs/id"
+        },
+        "question": {
+          "$ref": "common.schema.json#/$defs/plainText"
+        },
+        "answer": {
+          "$ref": "common.schema.json#/$defs/plainText"
+        },
+        "distractors": {
+          "type": "array",
+          "items": {
+            "$ref": "common.schema.json#/$defs/plainText"
+          },
+          "minItems": 3,
+          "maxItems": 3
+        },
+        "explanation": {
+          "$ref": "common.schema.json#/$defs/richText"
+        }
+      },
+      "additionalProperties": false,
+      "description": "Multiple choice question. The CORRECT answer is stored separately from the 3 distractors; the client builds and shuffles the 4 options.",
+      "required": [
+        "id",
+        "question",
+        "answer",
+        "distractors",
+        "explanation"
+      ]
+    },
+    "annotation": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "$ref": "common.schema.json#/$defs/id"
+        },
+        "kind": {
+          "enum": [
+            "grammar",
+            "structure",
+            "discourse",
+            "vocabulary",
+            "pronunciation",
+            "style"
+          ]
+        },
+        "label": {
+          "$ref": "common.schema.json#/$defs/plainText"
+        },
+        "explanation": {
+          "$ref": "common.schema.json#/$defs/richText"
+        },
+        "grammarId": {
+          "$ref": "common.schema.json#/$defs/id"
+        },
+        "pages": {
+          "type": "array",
+          "items": {
+            "$ref": "common.schema.json#/$defs/plainText"
+          },
+          "minItems": 1,
+          "description": "Optional manual carousel pages for the mascot."
+        }
+      },
+      "additionalProperties": false,
+      "description": "Teaching note attached to an underlined span [[a:id|…]]; shown by the mascot when clicked.",
+      "required": [
+        "id",
+        "kind",
+        "label",
+        "explanation"
+      ]
+    },
+    "rubricItem": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "$ref": "common.schema.json#/$defs/id"
+        },
+        "criterion": {
+          "$ref": "common.schema.json#/$defs/plainText"
+        },
+        "aiCheck": {
+          "$ref": "common.schema.json#/$defs/plainText"
+        },
+        "grammarId": {
+          "$ref": "common.schema.json#/$defs/id"
+        },
+        "weight": {
+          "type": "number",
+          "minimum": 0,
+          "default": 1
+        }
+      },
+      "additionalProperties": false,
+      "description": "criterion = shown to learner (learner language); aiCheck = precise English instruction injected into the Gemini prompt.",
+      "required": [
+        "id",
+        "criterion",
+        "aiCheck"
+      ]
+    },
+    "voiceHint": {
+      "type": "object",
+      "properties": {
+        "gender": {
+          "enum": [
+            "female",
+            "male",
+            "any"
+          ]
+        },
+        "rate": {
+          "type": "number",
+          "minimum": 0.5,
+          "maximum": 1.5
+        },
+        "pitch": {
+          "type": "number",
+          "minimum": 0.5,
+          "maximum": 1.5
+        }
+      },
+      "additionalProperties": false,
+      "required": []
+    },
+    "date": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    }
+  }
+}

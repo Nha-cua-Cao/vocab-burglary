@@ -1,0 +1,251 @@
+{
+  "schemaVersion": 1,
+  "id": "u02-ls",
+  "unitId": "u02",
+  "title": "Preparing for the client meeting",
+  "mode": "dialogue",
+  "speakers": [
+    {
+      "id": "A",
+      "name": "Linh",
+      "voiceHint": {
+        "gender": "female",
+        "rate": 1.0,
+        "pitch": 1.05
+      }
+    },
+    {
+      "id": "B",
+      "name": "David",
+      "voiceHint": {
+        "gender": "male",
+        "rate": 0.95,
+        "pitch": 0.95
+      }
+    }
+  ],
+  "script": [
+    {
+      "id": "u02-ls-l01",
+      "speaker": "A",
+      "text": "[[a:u02-ls-a1|Hi David, do you have a minute?]] I'd like to talk about Thursday's client meeting."
+    },
+    {
+      "id": "u02-ls-l02",
+      "speaker": "B",
+      "text": "Sure, Linh. [[a:u02-ls-a2|I've just finished]] the slides, actually."
+    },
+    {
+      "id": "u02-ls-l03",
+      "speaker": "A",
+      "text": "Great. [[a:u02-ls-a3|Could you send]] me the [[b|agenda]] as well? I haven't seen it yet."
+    },
+    {
+      "id": "u02-ls-l04",
+      "speaker": "B",
+      "text": "Of course. By the way, the client asked if we could [[b|postpone]] the meeting to Friday."
+    },
+    {
+      "id": "u02-ls-l05",
+      "speaker": "A",
+      "text": "Hmm. [[a:u02-ls-a4|If we move it to Friday, we will have]] less time before the [[b|deadline]]."
+    },
+    {
+      "id": "u02-ls-l06",
+      "speaker": "B",
+      "text": "That's true. [[a:u02-ls-a5|Would you mind calling]] them to [[b|confirm]] the time? They usually listen to you."
+    },
+    {
+      "id": "u02-ls-l07",
+      "speaker": "A",
+      "text": "No problem. I'll call them this afternoon. Have you asked the design team for [[b|feedback]] yet?"
+    },
+    {
+      "id": "u02-ls-l08",
+      "speaker": "B",
+      "text": "[[a:u02-ls-a6|Not yet.]] I'll email them today."
+    },
+    {
+      "id": "u02-ls-l09",
+      "speaker": "A",
+      "text": "Perfect. [[a:u02-ls-a7|Let's follow up tomorrow morning.]] Thanks, David."
+    }
+  ],
+  "annotations": [
+    {
+      "id": "u02-ls-a1",
+      "kind": "structure",
+      "label": "Mở đầu cuộc trò chuyện công sở",
+      "explanation": "'Do you have a minute?' là cách mở lời lịch sự trước khi trao đổi công việc. Ngay sau đó Linh nêu luôn mục đích: 'I'd like to talk about…'."
+    },
+    {
+      "id": "u02-ls-a2",
+      "kind": "grammar",
+      "label": "Hiện tại hoàn thành + just",
+      "explanation": "'I've just finished' báo một việc vừa hoàn thành — rất hay dùng khi cập nhật tiến độ.",
+      "grammarId": "u02-g02"
+    },
+    {
+      "id": "u02-ls-a3",
+      "kind": "grammar",
+      "label": "Could you…?",
+      "explanation": "Linh dùng 'Could you send…?' để nhờ một cách lịch sự, thay vì câu mệnh lệnh 'Send me…'.",
+      "grammarId": "u02-g01"
+    },
+    {
+      "id": "u02-ls-a4",
+      "kind": "grammar",
+      "label": "Câu điều kiện loại 1",
+      "explanation": "'If we move it…, we will have less time' — nêu hệ quả có thể xảy ra để cân nhắc một đề xuất. Mệnh đề if dùng hiện tại đơn, mệnh đề chính dùng will.",
+      "grammarId": "u02-g03"
+    },
+    {
+      "id": "u02-ls-a5",
+      "kind": "grammar",
+      "label": "Would you mind + V-ing",
+      "explanation": "'Would you mind calling…?' lịch sự hơn 'Could you…?'. Chú ý động từ sau 'mind' ở dạng V-ing.",
+      "grammarId": "u02-g01"
+    },
+    {
+      "id": "u02-ls-a6",
+      "kind": "grammar",
+      "label": "Trả lời ngắn với 'yet'",
+      "explanation": "Khi được hỏi 'Have you … yet?', câu trả lời ngắn tự nhiên là 'Not yet.' rồi nói kế hoạch tiếp theo: 'I'll email them today.'",
+      "grammarId": "u02-g02"
+    },
+    {
+      "id": "u02-ls-a7",
+      "kind": "structure",
+      "label": "Kết thúc và hẹn theo dõi",
+      "explanation": "'Let's follow up tomorrow morning' chốt lại cuộc trao đổi bằng một bước tiếp theo cụ thể — cách kết thúc rất chuyên nghiệp."
+    }
+  ],
+  "dictation": {
+    "instructions": "Nghe đoạn hội thoại và điền 5 từ còn thiếu. Bạn chỉ được nghe 2 lần và không thể tạm dừng.",
+    "maxPlays": 2
+  },
+  "comprehension": {
+    "instructions": "Nghe lại đoạn hội thoại và chọn đáp án đúng. Bạn chỉ được nghe 2 lần.",
+    "maxPlays": 2,
+    "questions": [
+      {
+        "id": "u02-ls-q1",
+        "question": "What has David just finished?",
+        "answer": "The slides",
+        "distractors": [
+          "The agenda",
+          "The budget report",
+          "The client email"
+        ],
+        "explanation": "David: 'I've just finished the slides, actually.'"
+      },
+      {
+        "id": "u02-ls-q2",
+        "question": "What did the client ask for?",
+        "answer": "To move the meeting to Friday",
+        "distractors": [
+          "To cancel the meeting",
+          "To start the meeting earlier",
+          "To change the meeting room"
+        ],
+        "explanation": "'…the client asked if we could postpone the meeting to Friday.'"
+      },
+      {
+        "id": "u02-ls-q3",
+        "question": "Why is Linh worried about Friday?",
+        "answer": "They will have less time before the deadline.",
+        "distractors": [
+          "She is busy on Friday.",
+          "The client doesn't like Fridays.",
+          "The design team is on holiday."
+        ],
+        "explanation": "Linh: 'If we move it to Friday, we will have less time before the deadline.'"
+      },
+      {
+        "id": "u02-ls-q4",
+        "question": "Who will call the client?",
+        "answer": "Linh",
+        "distractors": [
+          "David",
+          "The design team",
+          "Nobody"
+        ],
+        "explanation": "David nhờ Linh gọi và Linh đồng ý: 'I'll call them this afternoon.'"
+      },
+      {
+        "id": "u02-ls-q5",
+        "question": "What will they do tomorrow morning?",
+        "answer": "Follow up on their tasks",
+        "distractors": [
+          "Meet the client",
+          "Finish the slides",
+          "Call the design team"
+        ],
+        "explanation": "Linh kết thúc bằng: 'Let's follow up tomorrow morning.'"
+      }
+    ]
+  },
+  "speaking": {
+    "format": "workplace-conversation",
+    "prompt": "Bạn là một thành viên trong nhóm dự án. Quản lý của bạn (Linh) muốn trao đổi nhanh về cuộc họp tuần tới. Hãy trả lời từng câu hỏi của Linh bằng tiếng Anh.",
+    "tips": [
+      "Dùng hiện tại hoàn thành với just / already / yet để cập nhật tiến độ.",
+      "Nhờ vả bằng Could you…? hoặc Would you mind + V-ing?",
+      "Dùng câu điều kiện loại 1 để nêu hệ quả."
+    ],
+    "userRole": "Thành viên nhóm dự án",
+    "partnerSpeakerId": "A",
+    "partnerTurns": [
+      {
+        "id": "u02-ls-t1",
+        "text": "Hi! Do you have a minute to talk about next week's project meeting?",
+        "modelResponse": "Sure. I've just finished the report, so I'm free now."
+      },
+      {
+        "id": "u02-ls-t2",
+        "text": "Great. Have you sent the agenda to the team yet?",
+        "modelResponse": "Not yet, sorry. Could you give me until this afternoon? I'll send it by three."
+      },
+      {
+        "id": "u02-ls-t3",
+        "text": "The client wants to postpone the meeting. What do you think will happen if we agree?",
+        "modelResponse": "If we postpone it, we will have less time to prepare the final budget. Would you mind asking them for a new date?"
+      },
+      {
+        "id": "u02-ls-t4",
+        "text": "OK. Is there anything you need from me before the meeting?",
+        "modelResponse": "Yes, could you check my slides? I'd really appreciate your feedback."
+      }
+    ],
+    "rubric": [
+      {
+        "id": "u02-ls-sp-r1",
+        "criterion": "Có ít nhất một yêu cầu lịch sự (Could you…? / Would you mind + V-ing?).",
+        "aiCheck": "The learner makes at least one polite request using 'Could you + base verb' or 'Would you mind + -ing'.",
+        "grammarId": "u02-g01"
+      },
+      {
+        "id": "u02-ls-sp-r2",
+        "criterion": "Dùng hiện tại hoàn thành với just / already / yet để cập nhật tiến độ.",
+        "aiCheck": "The learner uses the present perfect with just, already or yet at least once to give a progress update.",
+        "grammarId": "u02-g02"
+      },
+      {
+        "id": "u02-ls-sp-r3",
+        "criterion": "Dùng câu điều kiện loại 1 để nêu hệ quả.",
+        "aiCheck": "The learner uses a first conditional sentence (If + present simple, will + verb) at least once, most likely in answer to turn 3.",
+        "grammarId": "u02-g03"
+      },
+      {
+        "id": "u02-ls-sp-r4",
+        "criterion": "Trả lời đúng trọng tâm từng câu hỏi của Linh.",
+        "aiCheck": "Each learner turn is a relevant answer to the partner's preceding question (all 4 turns answered appropriately)."
+      },
+      {
+        "id": "u02-ls-sp-r5",
+        "criterion": "Dùng ít nhất 3 từ vựng của bài.",
+        "aiCheck": "The learner uses at least three of these unit words: agenda, postpone, deadline, colleague, feedback, clarify, attend, propose, approve, budget, confirm, delay, follow up, in charge of, remind."
+      }
+    ]
+  }
+}
