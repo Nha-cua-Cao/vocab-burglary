@@ -110,22 +110,6 @@ function HomeContent({ catalog, enrollments }: { catalog: Catalog; enrollments: 
   const all = t('home.filter.all');
   return (
     <div className={s.page}>
-      <GlassPanel className={s.hero} padding="none">
-        <div className={s.heroText}>
-          <AssetImage
-            className={s.logo}
-            src="assets/brand/logo-wordmark.png"
-            alt={t('app.title')}
-            fallback={<span className={s.logoText}>{t('app.title')}</span>}
-          />
-          <p className={s.tagline}>{t('app.tagline')}</p>
-        </div>
-        <div className={s.mascots} aria-hidden="true">
-          <Mascot name="fox" pose="waving" emoji="🦊" />
-          <Mascot name="dog" pose="waving" emoji="🐶" />
-        </div>
-      </GlassPanel>
-
       <GlassPanel className={s.toolbar} padding="none">
         <div className={s.searchRow}>
           <input

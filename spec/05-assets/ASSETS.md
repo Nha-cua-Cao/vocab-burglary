@@ -18,13 +18,13 @@
 
 ## 2. Mô tả nhân vật
 
-### Kit, chú cáo (vai trò: người hướng dẫn, giải thích)
+### Cáo, chú cáo (vai trò: người hướng dẫn, giải thích)
 - **Ngoại hình:** cáo đỏ trẻ, dáng thon. Lông màu cam hổ phách, ngực, mõm và chóp đuôi màu kem. Bốn chân mang "tất" đen, chóp tai đen. Đuôi to và bông.
 - **Mắt:** to, màu xanh ngọc lục bảo, có điểm sáng bóng.
 - **Phụ kiện:** kính tròn gọng mảnh, mắt kính trong suốt ánh aqua. Quàng một chiếc khăn mỏng bán trong suốt màu xanh aqua, trông như làm bằng kính.
 - **Tính cách:** thông minh, điềm tĩnh, thân thiện, kiểu "người thầy trẻ". Biểu cảm nhẹ nhàng, nụ cười tự tin.
 
-### Mochi, chú chó (vai trò: cổ vũ, chúc mừng, động viên)
+### Chó, chú chó (vai trò: cổ vũ, chúc mừng, động viên)
 - **Ngoại hình:** cún con lông xù, mũm mĩm, màu **trắng kem** (lai Samoyed/Pomeranian). Chóp tai hơi xám nhạt, má phúng phính, đuôi cuộn bông.
 - **Mắt:** tròn đen láy, long lanh. Hay lè chiếc lưỡi hồng nhỏ.
 - **Phụ kiện:** khăn bandana màu **xanh lá chanh (lime) bóng như kính**.
@@ -39,23 +39,23 @@
 
 | # | Đường dẫn / tên file | Kích thước | Mô tả |
 |---|---|---|---|
-| 1 | `mascot/mascot-fox-idle.png` | 1024×1024 | Kit đứng thả lỏng, mỉm cười nhẹ, hai tay buông tự nhiên |
-| 2 | `mascot/mascot-fox-talking.png` | 1024×1024 | Kit đang nói, miệng hé, một tay hơi đưa lên |
-| 3 | `mascot/mascot-fox-waving.png` | 1024×1024 | Kit vẫy tay chào, cười tươi |
-| 4 | `mascot/mascot-fox-pointing.png` | 1024×1024 | Kit chỉ tay sang phải người xem, mắt nhìn theo hướng chỉ |
-| 5 | `mascot/mascot-fox-explaining.png` | 1024×1024 | Kit cầm một chiếc máy tính bảng bằng kính phát sáng aqua (màn hình trống, không chữ), tay kia giơ lên như đang giảng bài |
-| 6 | `mascot/mascot-fox-thinking.png` | 1024×1024 | Kit đặt tay lên cằm, mắt nhìn lên, vẻ suy nghĩ |
-| 7 | `mascot/mascot-fox-happy.png` | 1024×1024 | Kit cười rạng rỡ, mắt híp lại |
-| 8 | `mascot/mascot-fox-celebrating.png` | 1024×1024 | Kit nhảy lên, hai tay giơ cao, xung quanh có vài bong bóng kính lấp lánh |
-| 9 | `mascot/mascot-fox-encouraging.png` | 1024×1024 | Kit giơ ngón cái hoặc nắm tay cổ vũ, nụ cười ấm áp |
-| 10 | `mascot/mascot-fox-surprised.png` | 1024×1024 | Kit tròn mắt, tai dựng, miệng chữ "o" (dùng khi báo lỗi) |
-| 11–20 | `mascot/mascot-dog-<pose>.png` | 1024×1024 | Mochi với **10 tư thế tương tự**: `idle, talking, waving, pointing, explaining, thinking, happy, celebrating, encouraging, surprised`. Riêng *explaining* thì Mochi cầm một tấm bảng kính trống, *celebrating* thì nhảy lên vẫy đuôi giữa confetti bóng bẩy. |
+| 1 | `mascot/mascot-fox-idle.png` | 1024×1024 | Cáo đứng thả lỏng, mỉm cười nhẹ, hai tay buông tự nhiên |
+| 2 | `mascot/mascot-fox-talking.png` | 1024×1024 | Cáo đang nói, miệng hé, một tay hơi đưa lên |
+| 3 | `mascot/mascot-fox-waving.png` | 1024×1024 | Cáo vẫy tay chào, cười tươi |
+| 4 | `mascot/mascot-fox-pointing.png` | 1024×1024 | Cáo chỉ tay sang phải người xem, mắt nhìn theo hướng chỉ |
+| 5 | `mascot/mascot-fox-explaining.png` | 1024×1024 | Cáo cầm một chiếc máy tính bảng bằng kính phát sáng aqua (màn hình trống, không chữ), tay kia giơ lên như đang giảng bài |
+| 6 | `mascot/mascot-fox-thinking.png` | 1024×1024 | Cáo đặt tay lên cằm, mắt nhìn lên, vẻ suy nghĩ |
+| 7 | `mascot/mascot-fox-happy.png` | 1024×1024 | Cáo cười rạng rỡ, mắt híp lại |
+| 8 | `mascot/mascot-fox-celebrating.png` | 1024×1024 | Cáo nhảy lên, hai tay giơ cao, xung quanh có vài bong bóng kính lấp lánh |
+| 9 | `mascot/mascot-fox-encouraging.png` | 1024×1024 | Cáo giơ ngón cái hoặc nắm tay cổ vũ, nụ cười ấm áp |
+| 10 | `mascot/mascot-fox-surprised.png` | 1024×1024 | Cáo tròn mắt, tai dựng, miệng chữ "o" (dùng khi báo lỗi) |
+| 11–20 | `mascot/mascot-dog-<pose>.png` | 1024×1024 | Chó với **10 tư thế tương tự**: `idle, talking, waving, pointing, explaining, thinking, happy, celebrating, encouraging, surprised`. Riêng *explaining* thì Chó cầm một tấm bảng kính trống, *celebrating* thì nhảy lên vẫy đuôi giữa confetti bóng bẩy. |
 | 21 | `brand/logo-mark.png` | 512×512 | Biểu tượng app: quả cầu kính bóng màu đen ánh aqua, bên trong có bóng chữ "speech bubble" hoặc chiếc lá aqua, không chữ |
 | 22 | `brand/logo-wordmark.png` | 1200×300 | Logo kèm chữ "Vocab Burglary" theo phong cách kính bóng, nền trong suốt. Có thể tự gõ chữ bằng Canva nếu AI vẽ chữ sai. |
 | 23 | `brand/favicon.png` | 512×512 | Phiên bản đơn giản của logo-mark, rõ nét ở kích thước nhỏ |
 | 24 | `brand/og-image.png` | 1200×630 | Ảnh chia sẻ mạng xã hội: nền đen kính và aurora aqua, có logo và hai mascot |
 | 25 | `backgrounds/bg-aurora-dark.webp` (hoặc `.png`) | 2560×1440 | Hình nền: đen sâu, dải cực quang mềm màu aqua/xanh ngọc/xanh lá, vài đốm bokeh và bong bóng kính mờ. **Tối và ít chi tiết** để chữ trên đó dễ đọc. Không chữ. |
-| 26 | `../data/courses/en-vi-b1-work-life/cover.webp` | 1280×720 | Ảnh bìa course mẫu: khung cảnh văn phòng hiện đại về đêm theo phong cách kính Aero, tông đen–aqua, có thể có Kit và Mochi. Không chữ. |
+| 26 | `../data/courses/en-vi-b1-work-life/cover.webp` | 1280×720 | Ảnh bìa course mẫu: khung cảnh văn phòng hiện đại về đêm theo phong cách kính Aero, tông đen–aqua, có thể có Cáo và Chó. Không chữ. |
 
 > Mỗi course mới cần **một ảnh bìa 1280×720** riêng; Course Builder sẽ tự cắt và nén ảnh này.
 
@@ -65,17 +65,17 @@
 2. **Tạo từng tư thế:** đưa ảnh tham chiếu vào công cụ (tính năng image reference / edit) kèm câu lệnh đổi tư thế. Làm vậy giúp các tư thế giữ được cùng khuôn mặt, màu và phụ kiện.
 3. **Tách nền và căn khung:** tách nền, đặt nhân vật vào khung 1024×1024 sao cho chân cách đáy khoảng 4 % và chiều cao như nhau giữa các tư thế. Có thể dùng một file Canva khung 1024×1024 làm mẫu chung.
 
-**Câu lệnh mẫu cho Kit (tiếng Anh, dùng tốt cho hầu hết công cụ AI):**
+**Câu lệnh mẫu cho Cáo (tiếng Anh, dùng tốt cho hầu hết công cụ AI):**
 ```
-Full-body 3D cartoon mascot of a young slender red fox named Kit, amber-orange fur with cream chest, muzzle and tail tip,
+Full-body 3D cartoon mascot of a young slender red fox named Cáo, amber-orange fur with cream chest, muzzle and tail tip,
 black paws and ear tips, big glossy emerald eyes, thin round glasses with aqua-tinted lenses, translucent aqua glass-like scarf.
 Smart, calm, friendly teacher personality. Frutiger Aero style, glossy smooth surfaces, soft studio lighting, aqua rim light.
 Three-quarter front view, centered, standing, plain white background, no text. Pose: <POSE>.
 ```
 
-**Câu lệnh mẫu cho Mochi:**
+**Câu lệnh mẫu cho Chó:**
 ```
-Full-body 3D cartoon mascot of a chubby fluffy cream-white puppy named Mochi (Samoyed/Pomeranian mix), light grey ear tips,
+Full-body 3D cartoon mascot of a chubby fluffy cream-white puppy named Chó (Samoyed/Pomeranian mix), light grey ear tips,
 round shiny black eyes, small pink tongue, curled fluffy tail, glossy lime-green glass-like bandana.
 Energetic, cheerful, cute personality. Frutiger Aero style, glossy smooth surfaces, soft studio lighting, aqua rim light.
 Three-quarter front view, centered, plain white background, no text. Pose: <POSE>.

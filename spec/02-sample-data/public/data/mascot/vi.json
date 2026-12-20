@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "locale": "vi",
   "characters": {
-    "fox": { "name": "Kit", "role": "guide", "assetPrefix": "mascot-fox" },
-    "dog": { "name": "Mochi", "role": "cheerleader", "assetPrefix": "mascot-dog" }
+    "fox": { "name": "Cáo", "role": "guide", "assetPrefix": "mascot-fox" },
+    "dog": { "name": "Chó", "role": "cheerleader", "assetPrefix": "mascot-dog" }
   },
   "tutorials": {
     "home": {
       "title": "Chào mừng bạn",
       "steps": [
-        { "id": "home-1", "character": "fox", "pose": "waving", "text": "Chào bạn! Mình là Kit, còn đây là Mochi. Tụi mình sẽ đồng hành cùng bạn trên hành trình chinh phục ngoại ngữ." },
+        { "id": "home-1", "character": "fox", "pose": "waving", "text": "Chào bạn! Mình là Cáo, còn đây là Chó. Tụi mình sẽ đồng hành cùng bạn trên hành trình chinh phục ngoại ngữ." },
         { "id": "home-2", "character": "dog", "pose": "happy", "text": "Bạn không cần đăng ký hay đăng nhập gì cả. Mọi tiến độ học được lưu ngay trên trình duyệt của bạn!" },
         { "id": "home-3", "character": "fox", "pose": "pointing", "target": "home-search", "placement": "bottom", "text": "Gõ vào đây để tìm khóa học theo tên hoặc chủ đề." },
         { "id": "home-4", "character": "fox", "pose": "pointing", "target": "home-filters", "placement": "bottom", "text": "Dùng bộ lọc để chọn ngôn ngữ muốn học, ngôn ngữ của bạn, trình độ và chủ đề." },
@@ -99,7 +99,7 @@
     "result.good": {
       "variants": [
         { "character": "dog", "pose": "celebrating", "text": "Xuất sắc! Bạn đạt {score}/{total}. Cứ giữ phong độ này nhé!" },
-        { "character": "dog", "pose": "happy", "text": "Giỏi quá! {score}/{total} — Mochi tự hào về bạn lắm!" },
+        { "character": "dog", "pose": "happy", "text": "Giỏi quá! {score}/{total} — Chó tự hào về bạn lắm!" },
         { "character": "fox", "pose": "happy", "text": "Rất tốt! {score}/{total}. Bạn đang tiến bộ rõ rệt đấy." }
       ]
     },

@@ -104,7 +104,7 @@
 ## 5. UX details
 * The Frutiger Aero black-glass look matches the main app, but the layout is denser and suited to forms: a sticky top bar (project title, save status "Đã lưu lúc 10:42", undo/redo, Validate, Export).
 * The left navigation and each editor pane scroll independently, with no page scroll.
-* Kit the fox appears in a small, dismissible help bubble on the first visit to each tab, explaining what the tab is for. Use simple builder-specific texts under `builder.help.*` in the locale file.
+* Cáo the fox appears in a small, dismissible help bubble on the first visit to each tab, explaining what the tab is for. Use simple builder-specific texts under `builder.help.*` in the locale file.
 * Keyboard shortcuts: Ctrl+S (save snapshot), Ctrl+Z / Ctrl+Y, and Ctrl+Enter (add a new example or line).
 * Large-text friendly: every text area auto-grows inside its local scroll area.
 

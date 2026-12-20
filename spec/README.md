@@ -1,6 +1,6 @@
 # Vocab Burglary: Bộ đặc tả, dữ liệu mẫu và prompt
 
-Ứng dụng học ngoại ngữ chạy hoàn toàn trên GitHub Pages và trình duyệt (IndexedDB + Gemini API do người học tự cung cấp key). Phong cách Frutiger Aero, tông đen kính bóng bẩy, có hai mascot là cáo Kit và chó Mochi.
+Ứng dụng học ngoại ngữ chạy hoàn toàn trên GitHub Pages và trình duyệt (IndexedDB + Gemini API do người học tự cung cấp key). Phong cách Frutiger Aero, tông đen kính bóng bẩy, có hai mascot là cáo Cáo và chó Chó.
 
 ## Nội dung
 
