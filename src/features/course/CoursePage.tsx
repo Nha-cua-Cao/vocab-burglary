@@ -4,7 +4,6 @@ import { AsyncView } from '../../data/AsyncView';
 import { loadCourse } from '../../data/loader';
 import type { Course } from '../../data/types';
 import { useAsync } from '../../data/useAsync';
-import { Badge } from '../../design/Badge';
 import { Button } from '../../design/Button';
 import { GlassPanel } from '../../design/GlassPanel';
 import { BookIcon, CheckIcon, LockIcon, ShuffleIcon, VolumeIcon } from '../../design/icons';
@@ -111,7 +110,6 @@ function IntroView({ courseId, course }: { courseId: string; course: Course }) {
                 <span className={s.unitName}>
                   {unitLabel(u.number)} · {u.title}
                 </span>
-                <Badge tone={u.status === 'ready' ? 'success' : 'neutral'}>{t(`course.unitStatus.${u.status}`)}</Badge>
               </li>
             ))}
           </ul>
