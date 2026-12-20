@@ -38,7 +38,7 @@
   gap: 8px;
   width: min(560px, calc(100vw - 24px));
   pointer-events: auto;
-  outline: none;
+  outline: none !important;
   transition: opacity 160ms var(--ease);
 }
 .bubble:focus-visible .panel {
