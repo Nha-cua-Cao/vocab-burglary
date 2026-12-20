@@ -243,12 +243,6 @@ function Bubble({ request, onClose, onTutorialEnd }: Omit<MascotLayerProps, 'sna
             </div>
           )}
           <div className={s.foot}>
-            {isTutorial && lastStep && (
-              <label className={s.check}>
-                <input type="checkbox" checked={disableAll} onChange={e => setDisableAll(e.target.checked)} />
-                {t('common.skipAllTutorials')}
-              </label>
-            )}
             <div className={s.actions}>
               {isTutorial && (
                 <Button variant="ghost" size="s" onClick={() => end('skipped')} data-tour="mascot-skip">
